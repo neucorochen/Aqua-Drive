@@ -1,0 +1,1898 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Aqua Drive</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjA0IiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+PGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0ibGdBIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYmZmNGZmIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzI3YjZmMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA3NTZiNSIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0ibGdHIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZTVmZmIwIi8+PHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiM2ZmQyM2EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxZjhhM2EiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImxnVyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuOTUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjA1Ii8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPjxwYXRoIGQ9Ik0xMDAgOEMxMjggNTAgMTc2IDg2IDE3NiAxMjhhNzYgNjggMCAwIDEtMTUyIDBDMjQgODYgNzIgNTAgMTAwIDhaIiBmaWxsPSJ1cmwoI2xnQSkiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxwYXRoIGQ9Ik0yNyAxNDBRNjIgMTEyIDEwMiAxMzBUMTczIDEzNFExNjQgMTkyIDEwMCAxOTZRMzYgMTkyIDI3IDE0MFoiIGZpbGw9InVybCgjbGdHKSIvPgo8cGF0aCBkPSJNOTQgMTMwaDEybDM2IDYycS00MiA4LTg0IDBaIiBmaWxsPSIjMmQ2Zjk2Ii8+CjxwYXRoIGQ9Ik0xMDAgMTM5djlNMTAwIDE1OHYxM00xMDAgMTgxdjEzIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxwYXRoIGQ9Ik05NiAyOEM3OCA1NiA0NiA4MiA0MyAxMTZRNzAgOTAgMTE0IDkyUTEzMCA3OCA5NiAyOFoiIGZpbGw9InVybCgjbGdXKSIgb3BhY2l0eT0iLjgiLz4KPGNpcmNsZSBjeD0iMTQwIiBjeT0iMTAyIiByPSIxMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjU1Ii8+PGNpcmNsZSBjeD0iMTM3IiBjeT0iOTkiIHI9IjMuNSIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--cur:url("data:image/png;base64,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") 0 1}
+*{cursor:var(--cur),auto!important}
+html,body{height:100%;overflow:hidden}
+body{font-family:"Segoe UI",Frutiger,"Open Sans",system-ui,sans-serif;color:#063f66;touch-action:none;user-select:none;
+ background:linear-gradient(#3f9fe0 0%,#8fd3f4 28%,#ccf0fa 48%,#a8dc9a 60%,#6bbd7c 100%)}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+.deco{position:fixed;border-radius:50%;pointer-events:none}
+.sun{width:34vmax;height:34vmax;right:-8vmax;top:-12vmax;background:radial-gradient(circle,#fff 0 8%,rgba(255,255,230,.7) 18%,transparent 65%)}
+.bubble{background:radial-gradient(circle at 32% 28%,#fff 0 6%,rgba(255,255,255,.35) 14%,rgba(190,240,255,.08) 55%,rgba(255,255,255,.55) 100%);animation:rise linear infinite;bottom:-80px}
+@keyframes rise{to{transform:translateY(-115vh) translateX(30px)}}
+.glass{background:linear-gradient(rgba(255,255,255,.88),rgba(200,238,255,.7));border:1px solid #fff;border-radius:22px;
+ box-shadow:0 8px 30px rgba(0,60,110,.35),inset 0 1px 8px #fff;backdrop-filter:blur(8px)}
+#hud{position:fixed;z-index:2;top:12px;left:12px;right:12px;display:flex;gap:8px;align-items:center;pointer-events:none}
+#hud .glass{padding:6px 12px;min-width:80px;text-align:center}
+#hud .glass:last-child{margin-left:auto}
+#hud small{display:block;font-size:12px;opacity:.75}
+#hud b{font-size:26px}
+#pause{pointer-events:auto;flex:none;width:60px;height:60px;margin:0;padding:8px;border-radius:50%;visibility:hidden}
+#pause svg{width:100%;height:100%;display:block}
+#mute{pointer-events:auto;flex:none;width:46px;height:46px;margin:0;padding:6px;border-radius:50%}
+#mute svg{width:100%;height:100%;display:block}
+#mute .slash{display:none}
+#mute.off .slash{display:inline}
+#fade{position:fixed;inset:0;background:#dff7ff;opacity:0;transition:opacity .7s;pointer-events:none}
+#toast{position:fixed;left:50%;top:92px;transform:translateX(-50%);padding:8px 24px;font-size:20px;font-weight:600;white-space:nowrap;opacity:0;transition:opacity .4s;pointer-events:none}
+#toast.show{opacity:1}
+#effects{position:fixed;top:84px;left:12px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.fx{padding:5px 14px;border-radius:20px;font-size:14px;font-weight:600;color:#fff;border:1px solid #fff;text-shadow:0 1px 2px #0006}
+.good{background:linear-gradient(#a4e6c4,#2f9f86)}
+.bad{background:linear-gradient(#ffb7b0,#d65a78)}
+#screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:16px}
+#screen.start{justify-content:flex-start;padding-left:5vw}
+@media (max-aspect-ratio:1/1){#screen.start{justify-content:center;align-items:flex-end;padding:12px}#screen.start #panel{max-height:56%}}
+#panel{width:min(380px,100%);max-height:100%;overflow:auto;padding:20px;text-align:center}
+#logo svg{display:block;width:100%;max-width:300px;margin:0 auto}
+h1{font-size:40px;font-weight:300;color:#0877c9;text-shadow:0 2px 0 #fff,0 0 18px #9fe8ff}
+p{margin:8px 0;font-size:15px;line-height:1.4}
+button{position:relative;font:inherit;font-size:21px;font-weight:600;color:#fff;margin-top:12px;padding:10px 42px;border-radius:40px;border:1px solid #0a6fb3;cursor:pointer;
+ text-shadow:0 1px 2px #05507f;background:linear-gradient(#a8ecff 0%,#45c4f5 48%,#0b93e0 52%,#3fd0f7 100%);box-shadow:0 4px 12px rgba(0,80,140,.4),inset 0 1px 3px #fff}
+button:hover{filter:brightness(1.1)}
+</style>
+</head>
+<body>
+<div class="deco sun"></div>
+<canvas id="gl"></canvas>
+<div id="hud">
+ <button id="pause" aria-label="Пауза">
+  <svg viewBox="0 0 40 40">
+   <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4fbff"/><stop offset=".45" stop-color="#34c6f4"/><stop offset="1" stop-color="#0757b8"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4ffd9"/><stop offset=".45" stop-color="#8be32c"/><stop offset="1" stop-color="#23801a"/></linearGradient>
+   </defs>
+   <rect x="8" y="5" width="10" height="30" rx="5" fill="url(#g1)" stroke="#fff"/>
+   <rect x="22" y="5" width="10" height="30" rx="5" fill="url(#g2)" stroke="#fff"/>
+   <path d="M11 10v12M25 10v12" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  </svg>
+ </button>
+ <button id="mute"><svg viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M17 29V11l13-3v18"/><ellipse cx="13" cy="29" rx="4.5" ry="3.5" fill="#fff"/><ellipse cx="26" cy="26" rx="4.5" ry="3.5" fill="#fff"/>
+   <path class="slash" d="M7 7l26 26" stroke="#d6336c" stroke-width="4"/></svg></button>
+ <div class="glass"><small>Очки</small><b id="score">0</b></div>
+ <div class="glass"><small>Рекорд</small><b id="best">0</b></div>
+</div>
+<div id="effects"></div>
+<div id="fade"></div>
+<div id="toast" class="glass"></div>
+<div id="screen" class="start">
+ <div id="panel" class="glass">
+  <div id="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" role="img" aria-label="Aqua Drive"><defs>
+<linearGradient id="lgA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bff4ff"/><stop offset=".5" stop-color="#27b6f2"/><stop offset="1" stop-color="#0756b5"/></linearGradient>
+<linearGradient id="lgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5ffb0"/><stop offset=".55" stop-color="#6fd23a"/><stop offset="1" stop-color="#1f8a3a"/></linearGradient>
+<linearGradient id="lgW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+</defs><g transform="translate(0 3)"><path d="M100 8C128 50 176 86 176 128a76 68 0 0 1-152 0C24 86 72 50 100 8Z" fill="url(#lgA)" stroke="#fff" stroke-width="7"/>
+<path d="M27 140Q62 112 102 130T173 134Q164 192 100 196Q36 192 27 140Z" fill="url(#lgG)"/>
+<path d="M94 130h12l36 62q-42 8-84 0Z" fill="#2d6f96"/>
+<path d="M100 139v9M100 158v13M100 181v13" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M96 28C78 56 46 82 43 116Q70 90 114 92Q130 78 96 28Z" fill="url(#lgW)" opacity=".8"/>
+<circle cx="140" cy="102" r="10" fill="#fff" opacity=".55"/><circle cx="137" cy="99" r="3.5" fill="#fff"/></g><text x="315" y="98" text-anchor="middle" font-family="'Segoe UI',Frutiger,'Open Sans',Arial,sans-serif" font-weight="700" font-style="italic" font-size="90" textLength="210" lengthAdjust="spacingAndGlyphs" fill="url(#lgA)" stroke="#fff" stroke-width="10" stroke-linejoin="round" paint-order="stroke">Aqua</text><text x="315" y="176" text-anchor="middle" font-family="'Segoe UI',Frutiger,'Open Sans',Arial,sans-serif" font-weight="700" font-style="italic" font-size="84" textLength="220" lengthAdjust="spacingAndGlyphs" fill="url(#lgG)" stroke="#fff" stroke-width="10" stroke-linejoin="round" paint-order="stroke">Drive</text><circle cx="424" cy="36" r="11" fill="url(#lgA)" stroke="#fff" stroke-width="3"/><circle cx="407" cy="16" r="6" fill="url(#lgA)" stroke="#fff" stroke-width="2"/></svg></div>
+  <h1 id="title" hidden></h1>
+  <p id="msg">Объезжай препятствия: в каждой локации они свои. Золотые монеты дают +50 очков.</p>
+  <button id="play">Поехали!</button>
+  <p>Свайпай влево и вправо, чтобы менять полосу. Зелёные плиты подбрасывают машину. На компьютере: ← → или A D.</p>
+ </div>
+</div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+
+/* ---------- пузыри на фоне ---------- */
+for (let i = 0; i < 18; i++) {
+  const b = document.createElement('div'), s = 14 + Math.random() * 56;
+  b.className = 'deco bubble';
+  b.style.cssText = `width:${s}px;height:${s}px;left:${Math.random()*100}%;animation-duration:${9+Math.random()*14}s;animation-delay:-${Math.random()*20}s`;
+  document.body.insertBefore(b, $('gl'));
+}
+
+/* ---------- сохранение рекорда (localStorage) ---------- */
+const KEY = 'aquaDrive.best';
+let best = 0;
+try {
+  best = Number(localStorage.getItem(KEY)) || 0;
+  const old = JSON.parse(localStorage.getItem('aquaDrive.v1')); // рекорды из первой версии
+  if (old && old.records) best = Math.max(best, ...Object.values(old.records));
+} catch (e) {}
+$('best').textContent = best;
+
+/* ---------- WebGL ---------- */
+const canvas = $('gl');
+const gl = canvas.getContext('webgl', { antialias: true, premultipliedAlpha: false });
+if (!gl) $('msg').textContent = 'Этот браузер не поддерживает WebGL, игра не запустится.';
+
+function shader(type, src) {
+  const s = gl.createShader(type);
+  gl.shaderSource(s, src); gl.compileShader(s);
+  if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+  return s;
+}
+const prog = gl.createProgram();
+gl.attachShader(prog, shader(gl.VERTEX_SHADER, `
+attribute vec3 p, n;
+uniform mat4 vp;
+uniform vec3 pos, scl;
+uniform vec2 rot; // y, x
+uniform mat3 rig;
+uniform vec3 pivot, shift;
+varying vec3 vN, vW, vL, vP;
+vec3 turn(vec3 v){
+  float cx=cos(rot.y), sx=sin(rot.y), cy=cos(rot.x), sy=sin(rot.x);
+  v = vec3(v.x, v.y*cx - v.z*sx, v.y*sx + v.z*cx);
+  return vec3(v.x*cy + v.z*sy, v.y, -v.x*sy + v.z*cy);
+}
+void main(){
+  vL = p * scl;
+  vP = p;
+  vW = turn(p * scl) + pos;
+  vN = rig * turn(n / scl);
+  vW = rig * (vW - pivot) + pivot + shift;
+  gl_Position = vp * vec4(vW, 1.0);
+}`));
+gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, `
+precision mediump float;
+uniform vec4 col;
+uniform vec3 eye;
+uniform float mode;
+uniform sampler2D face;
+uniform vec3 fogCol, tint;
+uniform float night;
+varying vec3 vN, vW, vL, vP;
+void main(){
+  vec3 N = normalize(vN), V = normalize(eye - vW), L = normalize(vec3(0.45, 0.85, 0.5));
+  vec3 c = col.rgb;
+  float a = col.a;
+  if (mode > 4.5) { // светящиеся детали
+    gl_FragColor = vec4(mix(col.rgb, fogCol, 0.3 * smoothstep(50.0, 145.0, length(eye - vW))), a);
+    return;
+  }
+  bool lit = false;
+  if (mode > 3.5) { // защитный пузырь
+    float edge = pow(1.0 - abs(dot(N, V)), 2.0);
+    gl_FragColor = vec4(mix(col.rgb, vec3(1.0), edge * 0.5), 0.04 + 0.5 * edge);
+    return;
+  }
+  if (mode > 1.5) { // девочка: ровный мультяшный свет без бликов
+    if (mode > 2.5 && vP.z < 0.0) c = texture2D(face, vec2(0.5 - vP.x * 0.5, 0.5 - vP.y * 0.5)).rgb;
+    float soft = smoothstep(-0.6, 0.9, N.y);
+    gl_FragColor = vec4(c * (0.93 + 0.09 * soft), a);
+    return;
+  }
+  if (mode > 0.5 && abs(N.y) < 0.5) { // окна зданий
+    float u = abs(N.x) > 0.5 ? vL.z : vL.x;
+    vec2 g = fract(vec2(u / 1.1, vL.y / 1.2));
+    if (g.x > 0.12 && g.y > 0.16) {
+      c = mix(c, vec3(0.86, 0.97, 1.0), 0.2 + 0.25 * g.y);
+      lit = night > 0.5 && fract(sin(dot(floor(vec2(u / 1.1, vL.y / 1.2)), vec2(12.9, 78.2))) * 437.5) > 0.55;
+    }
+    c += 0.08 * smoothstep(0.7, 1.0, sin((u + vL.y) * 0.35));
+  }
+  float d = max(dot(N, L), 0.0);
+  float spec = pow(max(dot(N, normalize(L + V)), 0.0), 60.0);
+  float rim = pow(1.0 - max(dot(N, V), 0.0), 3.0);
+  c = c * (0.68 + 0.32 * d) + vec3(spec * 0.6) + vec3(0.6, 0.86, 1.0) * rim * 0.3;
+  c += 0.04 * smoothstep(0.1, 0.9, N.y) * step(0.5, 1.0 - mode);
+  c *= tint;
+  if (lit) c = vec3(1.0, 0.9, 0.6);
+  float fog = smoothstep(35.0, 145.0, length(eye - vW));
+  c = mix(c, fogCol, fog);
+  gl_FragColor = vec4(c, min(1.0, a + rim * 0.5 + spec));
+}`));
+gl.linkProgram(prog); gl.useProgram(prog);
+const loc = {};
+['vp', 'pos', 'scl', 'rot', 'col', 'eye', 'mode', 'fogCol', 'tint', 'night', 'rig', 'pivot', 'shift'].forEach(n => loc[n] = gl.getUniformLocation(prog, n));
+const aP = gl.getAttribLocation(prog, 'p'), aN = gl.getAttribLocation(prog, 'n');
+gl.enableVertexAttribArray(aP); gl.enableVertexAttribArray(aN);
+
+/* ---------- лицо девочки: рисуется на холсте и натягивается на голову ---------- */
+function paintFace() {
+  const c = document.createElement('canvas'); c.width = c.height = 512;
+  const g = c.getContext('2d');
+  const oval = (x, y, rx, ry, fill) => { g.fillStyle = fill; g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2); g.fill(); };
+  const curve = (x1, y1, cx, cy, x2, y2, color, width) => {
+    g.strokeStyle = color; g.lineWidth = width; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(x1, y1); g.quadraticCurveTo(cx, cy, x2, y2); g.stroke();
+  };
+  g.fillStyle = '#ffe3d6'; g.fillRect(0, 0, 512, 512);
+  for (const s of [-1, 1]) {
+    const x = 256 + s * 92, y = 282;
+    const blush = g.createRadialGradient(x + s * 24, 366, 2, x + s * 24, 366, 46);
+    blush.addColorStop(0, 'rgba(255,120,140,.5)'); blush.addColorStop(1, 'rgba(255,120,140,0)');
+    oval(x + s * 24, 366, 46, 28, blush);
+    oval(x, y, 49, 60, '#fff');
+    const iris = g.createLinearGradient(0, y - 50, 0, y + 55);
+    iris.addColorStop(0, '#0a3f8f'); iris.addColorStop(.5, '#1590e0'); iris.addColorStop(1, '#8ff0ff');
+    oval(x - s * 3, y + 4, 38, 52, iris);
+    oval(x - s * 3, y + 2, 17, 26, '#0b2c63');
+    oval(x - 15, y - 20, 14, 17, '#fff');
+    oval(x + 15, y + 28, 7, 8, '#fff');
+    curve(x - 54, y - 28, x, y - 88, x + 54, y - 28, '#17335f', 14);   // верхнее веко
+    curve(x + s * 50, y - 34, x + s * 62, y - 36, x + s * 70, y - 48, '#17335f', 8);
+    curve(x + s * 40, y - 46, x + s * 56, y - 56, x + s * 58, y - 70, '#17335f', 6);
+    curve(x - 36, y - 102, x, y - 116, x + 36, y - 102, '#3b86c9', 6); // брови
+  }
+  curve(250, 352, 256, 357, 262, 352, '#e59a8c', 4);                   // носик
+  g.fillStyle = '#e4607f';                                             // губы с улыбкой
+  g.beginPath(); g.moveTo(229, 391); g.quadraticCurveTo(246, 385, 256, 392); g.quadraticCurveTo(266, 385, 283, 391);
+  g.quadraticCurveTo(256, 422, 229, 391); g.fill();
+  curve(231, 391, 256, 399, 281, 391, '#a8324f', 3);
+  oval(262, 403, 9, 3, 'rgba(255,255,255,.7)');
+  return c;
+}
+if (gl) {
+  gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, paintFace());
+  gl.generateMipmap(gl.TEXTURE_2D);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+}
+
+/* ---------- геометрия ---------- */
+function mesh(data, idx) { // data: x,y,z,nx,ny,nz
+  const v = gl.createBuffer(), i = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, v); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data), gl.STATIC_DRAW);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, i); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(idx), gl.STATIC_DRAW);
+  return { v, i, count: idx.length };
+}
+function grid(nu, nv, fn) {
+  const d = [], x = [];
+  for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) d.push(...fn(i / nu, j / nv));
+  for (let j = 0; j < nv; j++) for (let i = 0; i < nu; i++) {
+    const a = j * (nu + 1) + i, b = a + nu + 1;
+    x.push(a, b, a + 1, b, b + 1, a + 1);
+  }
+  return mesh(d, x);
+}
+const TAU = Math.PI * 2;
+const pw = (v, e) => Math.sign(v) * Math.pow(Math.abs(v), e);
+// суперэллипсоид: e=1 шар, e<1 скруглённый куб (все размеры от -1 до 1)
+const blob = (e, nu = 28, nv = 18) => grid(nu, nv, (u, v) => {
+  const a = u * TAU, b = (v - 0.5) * Math.PI;
+  const c = Math.cos(a), s = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b);
+  return [pw(cb, e) * pw(c, e), pw(sb, e), pw(cb, e) * pw(s, e),
+          pw(cb, 2 - e) * pw(c, 2 - e), pw(sb, 2 - e), pw(cb, 2 - e) * pw(s, 2 - e)];
+});
+const SPHERE = blob(1), ROUND = blob(0.35), BALL = blob(1, 14, 9);
+const CONE = grid(18, 1, (u, v) => { const c = Math.cos(u * TAU), s = Math.sin(u * TAU); return [c * (1 - v), v * 2 - 1, s * (1 - v), c, 0.5, s]; });
+const BOX = (() => {
+  const d = [], x = [];
+  [[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]].forEach((n, f) => {
+    const t = n[0] ? [0,1,0] : [1,0,0];
+    const b = [n[1]*t[2]-n[2]*t[1], n[2]*t[0]-n[0]*t[2], n[0]*t[1]-n[1]*t[0]];
+    [[-1,-1],[1,-1],[1,1],[-1,1]].forEach(([s, r]) => d.push(...[0,1,2].map(k => n[k] + t[k]*s + b[k]*r), ...n));
+    x.push(f*4, f*4+1, f*4+2, f*4, f*4+2, f*4+3);
+  });
+  return mesh(d, x);
+})();
+const CYL = grid(24, 1, (u, v) => {
+  const c = Math.cos(u * TAU), s = Math.sin(u * TAU);
+  return [c, v * 2 - 1, s, c, 0, s];
+});
+const DROP = grid(32, 24, (u, v) => { // капля: шар с вытянутым верхом
+  const a = u * TAU, t = v * Math.PI;
+  const r = Math.sin(t) * Math.sin(t / 2) * 1.3, y = -Math.cos(t);
+  return [r * Math.cos(a), y, r * Math.sin(a), Math.sin(t) * Math.cos(a), y, Math.sin(t) * Math.sin(a)];
+});
+const ring = thick => grid(32, 10, (u, v) => {
+  const a = u * TAU, b = v * TAU, r = 1 + thick * Math.cos(b);
+  return [r * Math.cos(a), r * Math.sin(a), thick * Math.sin(b),
+          Math.cos(b) * Math.cos(a), Math.cos(b) * Math.sin(a), Math.sin(b)];
+});
+const TORUS = ring(0.16), ARCH = ring(0.035);
+
+let bound = null;
+const glass = []; // прозрачное рисуется последним
+const STILL = { m: new Float32Array([1,0,0, 0,1,0, 0,0,1]), pivot: [0,0,0], shift: [0,0,0] };
+let rig = STILL; // общий сдвиг и поворот машины вместе с водителем
+function makeRig(pivot, shift, yaw, pitch, roll) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cx = Math.cos(pitch), sx = Math.sin(pitch), cz = Math.cos(roll), sz = Math.sin(roll);
+  return { pivot, shift, m: new Float32Array([ // столбцы матрицы Ry * Rx * Rz
+    cy*cz + sy*sx*sz, cx*sz, -sy*cz + cy*sx*sz,
+    -cy*sz + sy*sx*cz, cx*cz, sy*sz + cy*sx*cz,
+    sy*cx, -sx, cy*cx]) };
+}
+function draw(m, x, y, z, sx, sy, sz, color, alpha = 1, ry = 0, rx = 0, mode = 0) {
+  if (alpha < 1) { glass.push([m, x, y, z, sx, sy, sz, color, alpha, ry, rx, mode, rig]); return; }
+  emit(m, x, y, z, sx, sy, sz, color, alpha, ry, rx, mode, rig);
+}
+function emit(m, x, y, z, sx, sy, sz, color, alpha, ry, rx, mode, r) {
+  if (bound !== m) {
+    gl.bindBuffer(gl.ARRAY_BUFFER, m.v);
+    gl.vertexAttribPointer(aP, 3, gl.FLOAT, false, 24, 0);
+    gl.vertexAttribPointer(aN, 3, gl.FLOAT, false, 24, 12);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, m.i);
+    bound = m;
+  }
+  gl.uniformMatrix3fv(loc.rig, false, r.m); gl.uniform3fv(loc.pivot, r.pivot); gl.uniform3fv(loc.shift, r.shift);
+  gl.uniform3f(loc.pos, x, y, z); gl.uniform3f(loc.scl, sx, sy, sz);
+  gl.uniform2f(loc.rot, ry, rx);
+  gl.uniform4f(loc.col, color[0], color[1], color[2], alpha);
+  gl.uniform1f(loc.mode, mode);
+  gl.drawElements(gl.TRIANGLES, m.count, gl.UNSIGNED_SHORT, 0);
+}
+
+function viewProj(eye, at, fov, aspect) {
+  const sub = (a, b) => [a[0]-b[0], a[1]-b[1], a[2]-b[2]];
+  const norm = a => { const l = Math.hypot(...a); return a.map(v => v / l); };
+  const cross = (a, b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
+  const dot = (a, b) => a[0]*b[0] + a[1]*b[1] + a[2]*b[2];
+  const z = norm(sub(eye, at)), x = norm(cross([0,1,0], z)), y = cross(z, x);
+  const f = 1 / Math.tan(fov / 2), n = 0.5, F = 200;
+  const A = (F + n) / (n - F), B = 2 * F * n / (n - F);
+  const tx = -dot(x, eye), ty = -dot(y, eye), tz = -dot(z, eye);
+  return new Float32Array([
+    x[0]*f/aspect, y[0]*f, z[0]*A, -z[0],
+    x[1]*f/aspect, y[1]*f, z[1]*A, -z[1],
+    x[2]*f/aspect, y[2]*f, z[2]*A, -z[2],
+    tx*f/aspect, ty*f, tz*A + B, -tz]);
+}
+
+/* ---------- город ---------- */
+const rnd = (a, b) => a + Math.random() * (b - a);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const GLASS_COLORS = [[.42,.72,.88],[.45,.78,.86],[.55,.82,.92],[.38,.66,.85],[.5,.8,.82]];
+const SPAN = 180;
+const city = [];
+let view = 1; // 1 — камера спереди (меню), 0 — сзади (гонка)
+for (const side of [-1, 1]) for (let i = 0; i < 18; i++) {
+  city.push({ x: side * rnd(13, 17), z: -i * SPAN / 18, w: rnd(1.8, 3), h: rnd(3, 11), c: pick(GLASS_COLORS), round: Math.random() < 0.4, dome: Math.random() < 0.5 });
+  city.push({ x: side * rnd(23, 34), z: -i * SPAN / 18 - 5, w: rnd(2, 3.5), h: rnd(8, 18), c: pick(GLASS_COLORS), round: Math.random() < 0.4, dome: Math.random() < 0.5 });
+}
+const wrapZ = z => ((z % SPAN) + SPAN) % SPAN - SPAN + 15; // от -165 до 15
+
+function drawBuilding(b, z) {
+  const { x, w, h, c } = b, M = b.round ? CYL : BOX, top = h * 2 - 1;
+  const white = [.94,.98,1], green = [.55,.78,.46];
+  draw(M, x, -0.1, z, w * 1.22, 0.7, w * 1.22, white);                 // цоколь
+  draw(M, x, h - 1, z, w, h, w, c, 1, 0, 0, 1);                        // башня
+  for (let k = 1; k < 3; k++) draw(M, x, top * k / 3, z, w * 1.07, 0.1, w * 1.07, white); // балконы
+  draw(M, x, top, z, w * 1.1, 0.18, w * 1.1, white);
+  if (b.dome) {
+    draw(SPHERE, x, top, z, w * 0.85, w * 0.6, w * 0.85, [.7,.93,1]);
+    draw(CYL, x, top + w * 0.6 + 0.8, z, 0.07, 0.9, 0.07, white);
+    draw(BALL, x, top + w * 0.6 + 1.8, z, 0.22, 0.22, 0.22, [.65,.88,.55]);
+  } else {                                                             // второй ярус и сад
+    draw(M, x, top + 1.1, z, w * 0.65, 1.1, w * 0.65, c, 1, 0, 0, 1);
+    draw(M, x, top + 2.3, z, w * 0.72, 0.14, w * 0.72, green);
+    for (const d of [-1, 1]) draw(BALL, x + d * w * 0.82, top + 0.6, z + w * 0.8, 0.5, 0.55, 0.5, green);
+    draw(BALL, x, top + 2.8, z, 0.6, 0.6, 0.6, green);
+  }
+}
+function drawCity(dist, time) {
+  draw(BOX, 0, -1.2, -50, 90, 0.5, 140, [.52,.77,.45]);           // трава
+  draw(BOX, 0, -0.55, -50, 5.8, 0.5, 140, [.34,.52,.64]);          // дорога
+  for (const s of [-1, 1]) {
+    draw(BOX, s * 6.1, -0.35, -50, 0.3, 0.45, 140, [.95,.99,1]);  // бордюр
+    draw(BOX, s * 5.25, -0.04, -80, 0.07, 0.01, 110, [.65,.88,.55]);
+    draw(BOX, s * 8.2, -0.6, -50, 1.6, 0.5, 140, [.5,.82,.9]);  // каналы с водой
+    draw(BOX, s * 9.95, -0.55, -80, 0.18, 0.55, 110, [.95,.99,1]);
+    for (let i = 0; i < 4; i++)                                    // холмы вдали
+      draw(BALL, s * (30 + i * 13), -4, -150 + i * 8, 16, 11 + i * 2, 12, [.47,.72,.5]);
+  }
+  for (let i = 0; i < 30; i++) {
+    const z = wrapZ(i * 6 + dist);
+    for (const x of [-1.8, 1.8]) draw(BOX, x, -0.04, z, 0.08, 0.01, 1.4, [.85,.98,1]);
+    for (const s of [-1, 1]) {                                     // кусты, цветы, блики воды
+      draw(BALL, s * 10.7, -0.35, z + 2, 0.55, 0.5, 0.7, [.38,.66,.38]);
+      draw(BALL, s * 10.45, 0.1, z + 2.3, 0.14, 0.14, 0.14, i % 2 ? [.98,.76,.86] : [.98,.98,.9]);
+      draw(BOX, s * (7.6 + (i % 3) * 0.5), -0.09, z, 0.35, 0.005, 0.07, [.9,1,1]);
+    }
+  }
+  for (let i = 0; i < 12; i++) {                                   // деревья и фонари
+    const z = wrapZ(i * 15 + dist);
+    for (const s of [-1, 1]) {
+      draw(CYL, s * 11.5, 0.4, z, 0.18, 1.1, 0.18, [.62,.52,.42]);
+      draw(BALL, s * 11.5, 2.0, z, 1.05, 1.0, 1.05, [.4,.68,.38]);
+      draw(BALL, s * 11.2, 2.8, z + 0.2, 0.75, 0.75, 0.75, [.5,.76,.43]);
+      draw(BALL, s * 12, 2.5, z + 0.4, 0.6, 0.6, 0.6, [.63,.83,.5]);
+      draw(CYL, s * 6.7, 1.2, z + 7, 0.08, 1.6, 0.08, [.9,.95,1]);
+      draw(BOX, s * 6.35, 2.8, z + 7, 0.4, 0.05, 0.06, [.9,.95,1]);
+      draw(BALL, s * 6.0, 2.65, z + 7, 0.26, 0.2, 0.26, [.9,1,1]);
+    }
+  }
+  for (let i = 0; i < 3; i++) {                                    // двойные арки
+    const z = wrapZ(i * 60 + 30 + dist);
+    draw(ARCH, 0, -0.2, z, 7.2, 7.2, 7.2, [.7,.95,1], 0.75);
+    draw(ARCH, 0, -0.2, z - 0.8, 6.8, 6.8, 6.8, [.75,.94,.8], 0.75);
+    for (let k = 1; k < 8; k++)
+      draw(BALL, Math.cos(k * Math.PI / 8) * 7.2, Math.sin(k * Math.PI / 8) * 7.2 - 0.2, z, 0.28, 0.28, 0.28, [.95,1,1]);
+  }
+  for (let i = 0; i < 4; i++) {                                    // фонтаны
+    const s = i % 2 ? 1 : -1, z = wrapZ(i * 45 + 8 + dist);
+    for (let k = 0; k < 6; k++) {
+      const t = (time * 0.8 + k / 6) % 1;
+      draw(BALL, s * 8.2 + (k % 2 ? t : -t) * 0.8, Math.sin(t * Math.PI) * 2.2, z, 0.16, 0.22, 0.16, [.85,.98,1]);
+    }
+  }
+  for (const b of city) drawBuilding(b, wrapZ(b.z + dist));
+  if (view > 0.01) for (const b of city) {                       // город позади, виден из меню
+    const z = 30 - wrapZ(b.z) * 0.6;
+    if (z < 130) drawBuilding(b, z);
+  }
+  for (let i = 0; i < 6; i++) {                                    // облака
+    const x = (i % 2 ? 1 : -1) * (8 + i * 6), y = 24 + (i % 3) * 3, z = -130 + i * 9;
+    for (const [dx, r] of [[-3, 2], [0, 3], [3.2, 2.2]]) draw(BALL, x + dx, y, z, r * 1.2, r * 0.8, r, [1,1,1]);
+  }
+  for (let i = 0; i < 7; i++) {                                    // воздушные шары
+    const s = i % 2 ? 1 : -1, z = wrapZ(i * 26 + dist * 0.35);
+    const x = s * (9 + i), y = 10 + (i % 3) * 3 + Math.sin(time + i) * 0.6;
+    draw(SPHERE, x, y, z, 1.2, 1.4, 1.2, [[.95,.98,1],[.55,.82,.95],[.7,.9,.68]][i % 3]);
+    draw(TORUS, x, y, z, 1.18, 1.18, 0.5, [1,1,1], 1, 0, Math.PI / 2);
+    for (const d of [-0.28, 0.28]) draw(BOX, x + d, y - 1.65, z, 0.02, 0.45, 0.02, [.4,.4,.45]);
+    draw(ROUND, x, y - 2.25, z, 0.4, 0.3, 0.4, [.8,.7,.56]);
+  }
+}
+
+/* ---------- плавные формы: сечения, трубки, плоские значки ---------- */
+function spline(pts, t) { // Catmull-Rom по списку массивов
+  const n = pts.length - 1, i = Math.min(n - 1, Math.floor(t * n)), f = t * n - i;
+  const a = pts[Math.max(0, i - 1)], b = pts[i], c = pts[i + 1], d = pts[Math.min(n, i + 2)];
+  return b.map((_, k) => 0.5 * (2*b[k] + (c[k]-a[k])*f + (2*a[k]-5*b[k]+4*c[k]-d[k])*f*f + (3*b[k]-a[k]-3*c[k]+d[k])*f*f*f));
+}
+const unit = v => { const l = Math.hypot(...v) || 1; return v.map(x => x / l); };
+const crs = (a, b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
+function surface(nu, nv, point) { // нормали считаются по соседним точкам
+  return grid(nu, nv, (u, v) => {
+    const e = 0.002, v0 = Math.max(e, Math.min(1 - e, v));
+    const du = point(u + e, v0).map((x, k) => x - point(u - e, v0)[k]);
+    const dv = point(u, v0 + e).map((x, k) => x - point(u, v0 - e)[k]);
+    return [...point(u, v), ...unit(crs(dv, du))];
+  });
+}
+// сечения вдоль z: [z, полуширина, низ, верх]
+const hull = (sec, e) => surface(36, 48, (u, v) => {
+  const [z, w, lo, hi] = spline(sec, v), a = u * TAU;
+  return [pw(Math.cos(a), e) * w, (lo + hi) / 2 + pw(Math.sin(a), e) * (hi - lo) / 2, z];
+});
+// фигура вращения вдоль y: [y, rx, rz, смещение по z]
+const lathe = sec => surface(28, 28, (u, v) => {
+  const [y, rx, rz, z] = spline(sec, v), a = -u * TAU;
+  return [Math.cos(a) * rx, y, z + Math.sin(a) * rz];
+});
+// трубка переменной толщины: [x, y, z, радиус]
+const tube = pts => grid(12, 30, (u, v) => {
+  const p = spline(pts, v), q = spline(pts, Math.min(1, v + 0.01)), o = spline(pts, Math.max(0, v - 0.01));
+  const t = unit([q[0]-o[0], q[1]-o[1], q[2]-o[2]]);
+  const s = unit(crs(t, Math.abs(t[1]) > 0.9 ? [1,0,0] : [0,1,0])), r = crs(s, t), a = u * TAU;
+  const n = [0,1,2].map(k => s[k] * Math.cos(a) + r[k] * Math.sin(a));
+  return [p[0] + n[0]*p[3], p[1] + n[1]*p[3], p[2] + n[2]*p[3], ...n];
+});
+function slab(tris, outline) { // объёмный значок из плоского контура
+  const d = [], x = [];
+  const add = (p, n) => { d.push(...p, ...n); return d.length / 6 - 1; };
+  for (const z of [1, -1]) for (const t of tris) x.push(...t.map(i => add([...outline[i], z], [0, 0, z])));
+  outline.forEach((a, i) => {
+    const b = outline[(i + 1) % outline.length], n = unit([b[1] - a[1], a[0] - b[0], 0]);
+    const q = [[...a, 1], [...b, 1], [...b, -1], [...a, -1]].map(p => add(p, n));
+    x.push(q[0], q[1], q[2], q[0], q[2], q[3]);
+  });
+  return mesh(d, x);
+}
+const SHIELD = slab([[0,1,2],[0,2,3],[0,3,4],[0,4,5],[0,5,6],[0,6,7]],
+  [[0,1],[-.85,.68],[-.78,-.15],[-.45,-.68],[0,-1],[.45,-.68],[.78,-.15],[.85,.68]].slice(0));
+const BOLT = slab([[0,1,5],[1,2,5],[2,3,4],[2,4,5]], [[.15,1],[-.6,-.1],[-.05,-.1],[-.25,-1],[.6,.2],[.05,.2]]);
+const ARROW = slab([[0,1,6],[2,3,4],[2,4,5]],
+  [[-1,0],[-.3,.55],[-.3,.2],[1,.2],[1,-.2],[-.3,-.2],[-.3,-.55]]);
+
+const FIN = slab([[0,1,2]], [[1,0],[-1,1],[-1,-1]]);
+
+/* ---------- машинка ---------- */
+const BODY = hull([[-1.85,.12,.42,.52],[-1.72,.55,.33,.66],[-1.3,.82,.28,.79],[-.75,.84,.28,.88],[-.4,.86,.28,.74],
+  [.2,.84,.28,.7],[.75,.87,.28,.77],[1.15,.92,.3,.95],[1.55,.78,.36,.86],[1.76,.2,.5,.66]], 0.7);
+const SKIRT = hull([[-1.7,.2,.26,.34],[-1.2,.82,.22,.4],[0,.88,.22,.4],[1.2,.9,.22,.4],[1.65,.2,.28,.38]], 0.6);
+const STRIPE = tube([[0,.56,-1.84,.02],[0,.68,-1.71,.05],[0,.8,-1.3,.07],[0,.885,-.78,.055],[0,.85,-.6,.02]]);
+const mirrorX = f => [-1, 1].map(f);
+const RAILS = mirrorX(s => tube([[s*.52,.84,-.66,.03],[s*.76,.8,-.35,.09],[s*.77,.78,.25,.09],[s*.74,.87,.75,.11],[s*.5,.95,1.05,.07]]));
+const CHROME_LINE = mirrorX(s => tube([[s*.6,.55,-1.66,.012],[s*.87,.58,-1,.022],[s*.89,.56,0,.022],[s*.93,.6,.9,.022],[s*.78,.62,1.56,.012]]));
+const FENDERS = mirrorX(s => [-1.05, 1.05].map(z => tube(
+  [[s*.9,.4,z-.58,.008],[s*.91,.68,z-.38,.085],[s*.91,.8,z,.115],[s*.91,.68,z+.38,.085],[s*.9,.4,z+.58,.008]])));
+const SCREEN = surface(24, 4, (u, v) => {
+  const a = (u - 0.5) * 2;
+  return [-a * (0.68 - v * 0.08), 0.86 + v * 0.33 - a * a * 0.03, -0.74 + v * 0.2 + a * a * 0.22];
+});
+const SCREEN_FRAME = tube([[-.68,.83,-.52,.022],[-.6,1.16,-.32,.022],[-.3,1.19,-.52,.022],[0,1.19,-.54,.022],[.3,1.19,-.52,.022],[.6,1.16,-.32,.022],[.68,.83,-.52,.022]]);
+const SEAT = lathe([[.65,.3,.07,.66],[.9,.36,.09,.7],[1.12,.33,.08,.75],[1.25,.2,.06,.77],[1.28,.01,.01,.77]]);
+const TIRE = ring(0.36);
+
+/* ---------- героиня: латексное боди, юбка-аквариум, хвостики из шаров ---------- */
+const HEAD = surface(32, 28, (u, v) => { // шар с узким подбородком
+  const a = -u * TAU, b = (v - 0.5) * Math.PI, y = Math.sin(b);
+  const k = 1 - 0.3 * Math.pow(Math.max(0, -y), 1.6);
+  return [Math.cos(b) * Math.cos(a) * k, y, Math.cos(b) * Math.sin(a) * (y < 0 ? 1 - 0.1 * y * y : 1)];
+});
+const BODICE = lathe([[.9,.17,.14,.23],[1.04,.118,.104,.24],[1.18,.158,.138,.23],[1.27,.17,.122,.23],[1.29,.15,.1,.23]]);
+const SHOULDERS = lathe([[1.26,.162,.11,.23],[1.34,.19,.1,.23],[1.39,.12,.08,.22],[1.43,.055,.055,.21],[1.56,.05,.05,.2]]);
+const RIM = lathe([[1.065,.135,.12,.23],[1.09,.15,.135,.23],[1.115,.135,.12,.23]]);
+const SAND = lathe([[.7,.01,.01,.23],[.72,.19,.17,.23],[.775,.285,.255,.23],[.81,.2,.18,.23],[.82,.01,.01,.23]]);
+const HAIR_CAP = lathe([[1.5,.05,.03,.34],[1.62,.24,.13,.3],[1.82,.31,.27,.22],[1.99,.27,.25,.2],[2.07,.14,.14,.19],[2.09,.005,.005,.19]]);
+const sides = f => [-1, 1].map(f);
+const TUFTS = sides(s => [
+  tube([[s*.5,1.2,.18,.07],[s*.53,1.08,.17,.065],[s*.6,.99,.15,.035],[s*.69,.97,.13,.003]]),
+  tube([[s*.49,1.19,.18,.05],[s*.46,1.06,.16,.038],[s*.42,.98,.14,.003]])]);
+const LOCKS = sides(s => tube([[s*.2,1.93,.02,.045],[s*.28,1.76,-.01,.055],[s*.265,1.58,0,.038],[s*.21,1.44,-.03,.003]]));
+const BANGS = [
+  [[.04,2.05,.07,.06],[-.09,2.01,-.1,.085],[-.2,1.9,-.09,.065],[-.27,1.76,-.04,.004]],
+  [[.05,2.06,.07,.06],[.03,2.01,-.11,.095],[-.04,1.9,-.135,.065],[-.15,1.82,-.11,.004]],
+  [[.05,2.05,.07,.05],[.13,2.0,-.095,.07],[.21,1.9,-.085,.052],[.27,1.76,-.04,.004]],
+  [[.02,2.07,.17,.028],[-.02,2.17,.1,.02],[.05,2.22,.05,.002]]
+].map(tube);
+// руки: плечо, локоть, кисть
+const POSES = {
+  sit:   sides(s => [[s*.17,1.34,.23],[s*.3,1.1,.05],[s*.15,1.08,-.31]]),
+  stand: [[[-.17,1.34,.23],[-.31,1.12,.18],[-.08,1.2,.04]], [[.17,1.34,.23],[.31,1.09,.22],[.37,.85,.15]]]
+};
+const mid = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+const ARMS = {};
+for (const key in POSES) ARMS[key] = POSES[key].map(([a, b, c]) => ({
+  upper: tube([[...a,.05],[...mid(a,b,.5),.044],[...b,.037]]),
+  cuff: tube([[...mid(b,c,.08),.036],[...mid(b,c,.4),.052],[...mid(b,c,.82),.075],[...mid(b,c,.84),.02]]),
+  gem: mid(b, c, .6), hand: c
+}));
+const LEGS = sides(s => tube([[s*.12,1.38,.23,.1],[s*.12,1.1,.22,.085],[s*.12,.8,.22,.062],[s*.13,.55,.23,.055]]));
+const BOOTS = sides(s => lathe([[0,.005,.005,.22],[.02,.17,.19,.22],[.09,.165,.18,.22],[.3,.12,.13,.23],[.55,.082,.085,.23],[.76,.09,.09,.23],[.77,.04,.04,.23]])
+  && surface(24, 24, (u, v) => {
+    const [y, r, z] = spline([[.0,.01,.22],[.02,.17,.21],[.1,.165,.22],[.3,.115,.23],[.55,.078,.23],[.76,.095,.23],[.775,.05,.23]], v), a = -u * TAU;
+    return [s * .13 + Math.cos(a) * r, y, z + Math.sin(a) * r];
+  }));
+
+// ox, oz: где она находится, ry: поворот, k: масштаб, standing: стоит или сидит за рулём
+function drawGirl(ox, oz, ry, k, standing, time) {
+  const cos = Math.cos(ry), sin = Math.sin(ry), L = standing ? 0.55 : 0;
+  const put = (m, dx, dy, dz, sx, sy, sz, c, mode = 2, a = 1, rx = 0) =>
+    draw(m, ox + (dx * cos + dz * sin) * k, dy * k, oz + (dz * cos - dx * sin) * k, sx * k, sy * k, sz * k, c, a, ry, rx, mode);
+  const part = (m, dx, dy, dz, sx, sy, sz, c, mode, a, rx) => put(m, dx, dy + L, dz, sx, sy, sz, c, mode, a, rx);
+  const form = (m, c, mode = 2) => part(m, 0, 0, 0, 1, 1, 1, c, mode);
+  const skin = [1,.89,.84], hair = [.27,.68,.98], hair2 = [.4,.77,1], latex = [.82,.79,.92],
+        teal = [.16,.62,.62], pearl = [.9,.88,.96], green = [.35,.95,.45], tie = [.45,.9,.72];
+
+  // боди и руки (латекс блестит: mode 0)
+  form(BODICE, latex, 0); form(SHOULDERS, skin); form(RIM, pearl, 0);
+  for (const arm of ARMS[standing ? 'stand' : 'sit']) {
+    form(arm.upper, teal, 0); form(arm.cuff, pearl, 0);
+    part(BALL, arm.gem[0], arm.gem[1], arm.gem[2] - 0.065, 0.025, 0.05, 0.02, green, 0);
+    part(BALL, arm.hand[0], arm.hand[1], arm.hand[2], 0.038, 0.045, 0.045, skin);
+  }
+
+  // юбка-аквариум
+  form(SAND, [1,.86,.45]);
+  for (const [px, pz, h] of [[-.17,.1,.17],[-.12,.08,.11],[.16,.12,.14],[.04,.4,.15]])
+    for (let i = 0; i < 4; i++)
+      part(BALL, px + Math.sin(i * 2 + time * 2) * 0.018, 0.8 + i * h / 3.4, pz, 0.022, 0.034, 0.015, [.2,.7,.28]);
+  for (const [phase, y, c] of [[0,.93,[1,.55,.08]],[2.6,.86,[1,.72,.1]],[4.4,.97,[1,.4,.3]]]) {
+    const a = time * 0.7 + phase, fx = Math.sin(a) * 0.23, fz = 0.23 - Math.cos(a) * 0.2, dir = Math.cos(a) > 0 ? 1 : -1;
+    part(BALL, fx, y, fz, 0.062, 0.038, 0.025, c);
+    part(FIN, fx - dir * 0.075, y, fz, dir * 0.032, 0.036, 0.008, c);
+    part(BALL, fx + dir * 0.034, y + 0.01, fz - 0.025, 0.009, 0.009, 0.006, [.05,.1,.2]);
+  }
+  part(SPHERE, 0, 0.89, 0.23, 0.37, 0.23, 0.33, [.3,.85,.95], 0, 0.34);   // стекло
+  part(TORUS, 0, 1.085, 0.23, 0.15, 0.135, 0.12, pearl, 0, 1, Math.PI / 2);
+
+  if (standing) {                                                        // леггинсы и сапоги
+    for (const m of LEGS) put(m, 0, 0, 0, 1, 1, 1, teal, 0);
+    for (const m of BOOTS) put(m, 0, 0, 0, 1, 1, 1, pearl, 0);
+    for (const s of [-1, 1]) put(BALL, s * .13, .27, .09, 0.035, 0.1, 0.03, green, 0);
+  }
+
+  // голова и волосы
+  part(HEAD, 0, 1.72, 0.17, 0.265, 0.275, 0.25, skin, 3);
+  form(HAIR_CAP, hair);
+  for (const m of LOCKS) form(m, hair);
+  for (const m of BANGS) form(m, hair);
+  const sway = Math.sin(time * 4) * 0.012;
+  [-1, 1].forEach((s, i) => {
+    part(SPHERE, s * 0.33, 2.02, 0.22, 0.215, 0.215, 0.2, hair2);        // верхний шар
+    part(SPHERE, s * 0.43 + sway, 1.68, 0.2, 0.175, 0.185, 0.165, hair);
+    part(SPHERE, s * 0.48 + sway * 2, 1.38, 0.18, 0.145, 0.16, 0.14, hair2);
+    part(TORUS, s * 0.5 + sway * 2, 1.22, 0.18, 0.075, 0.075, 0.13, tie, 2, 1, Math.PI / 2);
+    for (const m of TUFTS[i]) form(m, hair);
+    part(BALL, s * 0.38, 2.1, 0.045, 0.045, 0.03, 0.02, [.85,.97,1]);    // блик
+  });
+  // новогодняя шапка: плавный колпак, падающий назад, с широким пушистым ободком и помпоном
+  const red = [.9,.12,.2], red2 = [1,.3,.34], fluff = [1,1,1];
+  for (let i = 0; i <= 18; i++) {
+    const t = i / 18, r = 0.29 * Math.pow(1 - t, 0.9) + 0.04;
+    part(SPHERE, 0.2 * t * t, 2.08 + 0.52 * t - 0.14 * t * t, 0.17 + 0.3 * Math.pow(t, 1.5), r, r, r, t > 0.5 ? red2 : red);
+  }
+  for (let i = 0; i < 24; i++) {                                         // ободок
+    const a = i * TAU / 24, sn = Math.sin(a);
+    part(SPHERE, Math.cos(a) * 0.31, 2.0 + 0.04 * sn, 0.17 + sn * 0.3, 0.1, 0.085, 0.1, fluff);
+  }
+  part(SPHERE, 0.2, 2.5, 0.47, 0.115, 0.115, 0.115, fluff);              // помпон
+  // передняя часть: складка колпака, остролист с ягодами и золотая звёздочка на ободке
+  for (let i = 0; i < 20; i++) {                                         // подклад колпака над ободком
+    const a = i * TAU / 20, sn = Math.sin(a);
+    part(SPHERE, Math.cos(a) * 0.26, 2.09 + 0.04 * sn, 0.17 + sn * 0.26, 0.1, 0.09, 0.1, red);
+  }
+  for (const s of [-1, 1]) {
+    part(SPHERE, s * 0.085, 2.0, -0.17, 0.085, 0.03, 0.045, [.15,.62,.3], 2, 1, s * 0.5);
+    part(SPHERE, s * 0.04, 2.0, -0.19, 0.04, 0.025, 0.03, [.2,.72,.36]);
+  }
+  for (const [dx, dy] of [[0, 0], [-0.04, -0.02], [0.04, -0.02]]) part(SPHERE, dx, 2.02 + dy, -0.2, 0.035, 0.035, 0.03, [.9,.1,.18]);
+  part(BALL, -0.17, 1.99, -0.2, 0.045, 0.045, 0.02, [1,.86,.3], 5); part(BALL, 0.17, 1.99, -0.2, 0.045, 0.045, 0.02, [1,.86,.3], 5);
+  for (let i = 0; i < 5; i++)                                            // заколка-цветок
+    part(BALL, 0.17 + Math.cos(i * TAU / 5) * 0.03, 1.975 + Math.sin(i * TAU / 5) * 0.03, -0.095, 0.022, 0.022, 0.012, pearl);
+}
+
+function drawCar(x, tilt, dist, time) {
+  const ry = -tilt * 0.12, cos = Math.cos(ry), sin = Math.sin(ry);
+  const part = (m, dx, dy, dz, sx, sy, sz, c, a = 1, rx = 0, mode = 0, turn = 0) =>
+    draw(m, x + dx * cos + dz * sin, dy, dz * cos - dx * sin, sx, sy, sz, c, a, ry + turn, rx, mode);
+  const shape = (m, c, a = 1, mode = 0) => part(m, 0, 0, 0, 1, 1, 1, c, a, 0, mode);
+  const body = [.2,.72,.97], white = [.96,.99,1], mint = [.66,.92,.84], dark = [.1,.17,.27], chrome = [.8,.9,.97];
+
+  shape(BODY, body); shape(SKIRT, white); shape(STRIPE, white);
+  for (const m of RAILS) shape(m, white);
+  for (const m of CHROME_LINE) shape(m, chrome);
+  for (const side of FENDERS) for (const m of side) shape(m, body);
+  part(ROUND, 0, 0.7, 0.12, 0.66, 0.035, 0.68, dark);                // салон
+  shape(SEAT, white);
+  shape(SCREEN, [.75,.94,1], 0.24); shape(SCREEN_FRAME, chrome);
+  part(TORUS, 0, 1.05, -0.35, 0.18, 0.18, 0.18, dark, 1, -0.4);      // руль
+  part(BALL, 0, 1.05, -0.35, 0.05, 0.05, 0.04, chrome);
+  for (const s of [-1, 1]) {
+    for (const z of [-1.05, 1.05]) {                                 // колёса
+      part(TIRE, s * 0.95, 0.37, z, 0.27, 0.27, 0.27, dark, 1, 0, 0, Math.PI / 2);
+      part(BALL, s * 0.99, 0.37, z, 0.07, 0.22, 0.22, white);
+      for (let k = 0; k < 5; k++) part(BOX, s * 1.065, 0.37, z, 0.012, 0.19, 0.022, chrome, 1, dist * 2 + k * Math.PI / 5);
+      part(BALL, s * 1.08, 0.37, z, 0.035, 0.065, 0.065, body);
+    }
+    part(SPHERE, s * 0.52, 0.65, -1.6, 0.17, 0.12, 0.17, chrome);    // фары
+    part(SPHERE, s * 0.52, 0.66, -1.69, 0.13, 0.09, 0.11, [1,1,.86]);
+    part(SPHERE, s * 0.55, 0.7, 1.66, 0.2, 0.075, 0.07, [1,.38,.45]);
+    part(BALL, s * 0.38, 0.38, 1.66, 0.09, 0.09, 0.12, chrome);
+    part(BOX, s * 0.87, 0.9, -0.56, 0.1, 0.018, 0.025, chrome);      // зеркала
+    part(SPHERE, s * 1.0, 0.95, -0.56, 0.11, 0.085, 0.06, white);
+  }
+  part(ROUND, 0, 0.47, -1.75, 0.34, 0.07, 0.04, dark);               // решётка
+  for (const y of [0.45, 0.5]) part(BOX, 0, y, -1.795, 0.27, 0.008, 0.004, chrome);
+  part(ROUND, 0, 0.55, 1.73, 0.26, 0.085, 0.025, white);             // номер
+  // новогодние украшения: венок, гирлянды, ёлочка на багажнике, подарки, снежные шапки
+  const tw = [[1,.35,.4],[1,.88,.3],[.45,.85,1],[.6,1,.6]], tk = Math.floor(time * 3);
+  const green = [.14,.58,.34], gold = [1,.85,.3], redb = [.92,.15,.22];
+  for (let i = 0; i < 12; i++) {                                     // венок на решётке
+    const a = i * TAU / 12;
+    part(BALL, Math.cos(a) * 0.2, 0.7 + Math.sin(a) * 0.2, -1.8, 0.07, 0.07, 0.065, green);
+  }
+  for (const a of [0.7, 2.2, 3.9, 5.4]) part(BALL, Math.cos(a) * 0.2, 0.7 + Math.sin(a) * 0.2, -1.85, 0.04, 0.04, 0.04, redb);
+  part(BALL, 0, 0.9, -1.84, 0.1, 0.07, 0.04, redb); part(BALL, 0.0, 0.9, -1.86, 0.035, 0.035, 0.03, gold);   // бантик
+  for (const s of [-1, 1]) {                                         // гирлянда по бортам
+    for (let i = 0; i < 8; i++) part(BALL, s * 0.79, 0.97 - Math.sin(i / 7 * Math.PI) * 0.05, -0.3 + i * 0.17, 0.035, 0.035, 0.035, tw[(i + tk) % 4], 1, 0, 5);
+  }
+  for (let i = 0; i < 9; i++) part(BALL, -0.62 + i * 0.155, 1.0 - Math.sin(i / 8 * Math.PI) * 0.06, 1.38, 0.032, 0.032, 0.032, tw[(i + tk) % 4], 1, 0, 5); // гирлянда на корме
+  // ёлочка на багажнике
+  part(CYL, 0, 1.06, 1.05, 0.03, 0.06, 0.03, [.5,.34,.22]);
+  [[1.14, 0.2, 0.12], [1.26, 0.15, 0.11], [1.37, 0.1, 0.1]].forEach(([y, r, h], l) => {
+    part(CONE, 0, y, 1.05, r, h, r, green);
+    part(CONE, 0, y + h * 0.35, 1.05, r * 0.72, h * 0.6, r * 0.72, [.97,.99,1]);
+    for (let i = 0; i < 3; i++) { const a = i * 2.1 + l; part(BALL, Math.cos(a) * r * 0.75, y - 0.03, 1.05 + Math.sin(a) * r * 0.75, 0.025, 0.025, 0.025, tw[(i + l + tk) % 4], 1, 0, 5); }
+  });
+  part(BALL, 0, 1.5, 1.05, 0.05, 0.05, 0.05, gold, 1, 0, 5);          // звезда
+  for (const s of [-1, 1]) {                                         // подарки со ступенчатым бантом
+    const c = s > 0 ? [.9,.2,.3] : [.25,.72,.9];
+    part(ROUND, s * 0.38, 1.1, 1.12, 0.12, 0.1, 0.12, c);
+    part(BOX, s * 0.38, 1.11, 1.12, 0.125, 0.105, 0.025, gold);
+    part(BOX, s * 0.38, 1.11, 1.12, 0.025, 0.105, 0.125, gold);
+    part(BALL, s * 0.38 - 0.03, 1.2, 1.12, 0.035, 0.025, 0.03, gold); part(BALL, s * 0.38 + 0.03, 1.2, 1.12, 0.035, 0.025, 0.03, gold);
+  }
+  for (const s of [-1, 1]) part(SPHERE, s * 0.64, 0.98, 0.35, 0.16, 0.035, 0.34, [.97,.99,1]);   // снег на крыльях
+  part(ROUND, 0, 1.0, 1.42, 0.62, 0.028, 0.13, mint);                // маленький спойлер
+  for (const s of [-0.4, 0.4]) part(BOX, s, 0.93, 1.42, 0.035, 0.07, 0.05, chrome);
+
+  // в стартовом меню она стоит рядом с машиной, в гонке сидит за рулём
+  if (state === 'menu') drawGirl(1.48, -1.4, 0.12, 0.9, true, time);
+  else drawGirl(x, 0, ry, 1, false, time);
+}
+
+/* ---------- баффы и дебаффы ---------- */
+function drawPickup(o, time) {
+  const f = FX[o.type], c = f.color, y = 1.15 + Math.sin(time * 4 + o.z * 0) * 0.1, x = o.x, z = o.z;
+  const swing = Math.sin(time * 2.5) * 0.35, white = [1,1,1], K = 1.35;
+  const put = (m, px, py, pz, sx, sy, sz, ...rest) =>
+    draw(m, x + (px - x) * K, y + (py - y) * K, z + (pz - z) * K, sx * K, sy * K, sz * K, ...rest);
+  draw(TORUS, x, 0.07, z, 0.9, 0.9, 0.4, f.good ? [.45,.95,.7] : [1,.45,.55], 1, 0, Math.PI / 2);
+  if (o.type === 'slow') {          // улитка
+    put(SPHERE, x + 0.05, y - 0.42, z, 0.8, 0.17, 0.3, [.62,.9,.55]);
+    put(SPHERE, x + 0.18, y, z, 0.48, 0.48, 0.28, c);
+    for (const r of [0.31, 0.15]) put(TORUS, x + 0.18, y, z + 0.28, r, r, r * 0.8, white);
+    put(SPHERE, x - 0.55, y - 0.2, z, 0.22, 0.3, 0.22, [.62,.9,.55]);
+    for (const d of [-0.13, 0.13]) {
+      put(CYL, x - 0.55 + d, y + 0.18, z, 0.03, 0.17, 0.03, [.62,.9,.55]);
+      put(BALL, x - 0.55 + d, y + 0.38, z, 0.09, 0.09, 0.09, white);
+      put(BALL, x - 0.55 + d, y + 0.38, z + 0.08, 0.045, 0.045, 0.03, [.05,.1,.2]);
+    }
+  } else if (o.type === 'shield') { // щит с крестом
+    put(SHIELD, x, y, z, 0.8, 0.8, 0.1, white, 1, swing);
+    put(SHIELD, x, y, z, 0.66, 0.66, 0.14, c, 1, swing);
+    for (const [w, h] of [[0.09, 0.32], [0.3, 0.095]])
+      put(BOX, x + 0.16 * Math.sin(swing), y + 0.04, z + 0.16 * Math.cos(swing), w, h, 0.02, white, 1, swing);
+  } else if (o.type === 'fast') {   // молния
+    put(BOLT, x, y + 0.05, z, 0.95, 0.95, 0.16, c, 1, swing);
+  } else {                          // две встречные стрелки
+    put(ARROW, x - 0.08, y + 0.3, z, 0.7, 0.55, 0.13, c, 1, swing * 0.6);
+    put(ARROW, x + 0.08, y - 0.3, z, -0.7, 0.55, 0.13, [1,.62,.3], 1, swing * 0.6);
+  }
+}
+
+/* ---------- препятствия ---------- */
+// у каждой локации свои препятствия: город, подводный тоннель, облака, ночь
+const TYPES_BY_ZONE = [['ball', 'fountain', 'bed'], ['jelly', 'clam', 'anchor'], ['cloud', 'balloon', 'pinwheel'], ['speaker', 'disco', 'arcade'], ['snowman', 'tree', 'snowball']];
+const MOVERS = ['ball', 'jelly', 'cloud', 'disco', 'snowball']; // перекатывается или переплывает в соседнюю полосу
+const WEDGES = [0,1,2,3,4,5].map(i => surface(8, 18, (u, v) => { // дольки пляжного мяча
+  const a = -(i + u) * TAU / 6, b = (v - 0.5) * Math.PI;
+  return [Math.cos(b) * Math.cos(a), Math.sin(b), Math.cos(b) * Math.sin(a)];
+}));
+const obWhite = [.97,.99,1], obDark = [.05,.1,.22];
+// рисование относительно препятствия
+const local = o => (m, dx, y, dz, sx, sy, sz, c, a, ry, rx, mode) => draw(m, o.x + dx, y, o.z + dz, sx, sy, sz, c, a, ry, rx, mode);
+function face(d, y, z, k = 1, angry = false) {
+  for (const s of [-1, 1]) {
+    d(BALL, s * 0.3 * k, y, z, 0.15 * k, 0.18 * k, 0.07, obWhite);
+    d(BALL, s * 0.28 * k, y - 0.02, z + 0.07, 0.08 * k, 0.1 * k, 0.04, obDark);
+    d(BALL, s * 0.25 * k, y + 0.04, z + 0.11, 0.03 * k, 0.035 * k, 0.02, obWhite);
+    if (angry) for (let i = 0; i < 3; i++) d(BALL, s * (0.17 + i * 0.12) * k, y + 0.2 + i * 0.06, z + 0.04, 0.08, 0.04, 0.04, obDark);
+  }
+  d(BALL, 0, y - 0.3 * k, z, 0.12 * k, angry ? 0.04 : 0.08 * k, 0.04, obDark);
+}
+// чаша и вода фонтана твёрдые и в аварии не меняют размер
+function fountainBasin(d) {
+  d(CYL, 0, 0.3, 0, 1.3, 0.3, 1.3, obWhite);
+  d(SPHERE, 0, 0.6, 0, 1.2, 0.05, 1.2, [.25,.72,.97]);
+  d(TORUS, 0, 0.6, 0, 1.25, 1.25, 0.8, obWhite, 1, 0, Math.PI / 2);
+}
+const DRAW = {
+  fountain(d, t) {
+    fountainBasin(d);
+    d(CYL, 0, 0.98, 0, 0.17, 0.4, 0.17, obWhite);
+    d(SPHERE, 0, 1.38, 0, 0.6, 0.14, 0.6, obWhite);
+    d(SPHERE, 0, 1.47, 0, 0.52, 0.07, 0.52, [.25,.72,.97]);
+    for (let j = 0; j < 6; j++) for (let i = 0; i < 4; i++) {
+      const p = (t * 0.9 + i / 4) % 1, a = j * TAU / 6, r = p;
+      d(BALL, Math.cos(a) * r, 1.5 + Math.sin(p * Math.PI) * 0.65 - p * 0.85, Math.sin(a) * r, 0.085, 0.11, 0.085, [.68,.92,1]);
+    }
+    d(DROP, 0, 2.2, 0, 0.17, -0.3, 0.17, [.45,.82,1]);
+  },
+  ball(d, t) {
+    const C = [[.95,.25,.22],obWhite,[1,.8,.08],obWhite,[.08,.52,.95],obWhite];
+    const y = 1.08 + Math.abs(Math.sin(t * 3)) * 0.35, spin = Math.sin(t) * 0.7;
+    WEDGES.forEach((w, i) => d(w, 0, y, 0, 1.05, 1.05, 1.05, C[i], 1, spin, 0.5));
+    d(BALL, 0, y + 1.05 * Math.cos(0.5), 1.05 * Math.sin(0.5) * Math.cos(spin), 0.2, 0.14, 0.2, obWhite);
+    d(SPHERE, 0, 0.02, 0, 0.8, 0.01, 0.6, [.18,.34,.46]);
+  },
+  bed(d, t) {
+    d(ROUND, 0, 0.42, 0, 1.2, 0.43, 0.78, [.93,.62,.48]);
+    d(ROUND, 0, 0.84, 0, 1.28, 0.09, 0.86, obWhite);
+    for (const dx of [-0.75, -0.25, 0.25, 0.75]) d(SPHERE, dx, 1.03, 0, 0.4, 0.28, 0.5, [.25,.64,.22]);
+    [[-0.7,1.65,[1,.35,.6]],[0,1.98,[1,.82,.1]],[0.7,1.6,[.65,.4,.95]]].forEach(([dx, h, c], n) => {
+      const bend = Math.sin(t * 2 + n) * 0.05;
+      d(CYL, dx, (h + 0.9) / 2, 0.1, 0.045, (h - 0.9) / 2, 0.045, [.2,.56,.18]);
+      for (let i = 0; i < 6; i++) {
+        const a = i * TAU / 6 + bend;
+        d(BALL, dx + bend + Math.cos(a) * 0.23, h + Math.sin(a) * 0.23, 0.14, 0.16, 0.16, 0.07, c);
+      }
+      d(BALL, dx + bend, h, 0.22, 0.13, 0.13, 0.08, [1,.88,.2]);
+    });
+  },
+  jelly(d, t) {      // медуза
+    const y = 1.55 + Math.sin(t * 2.5) * 0.15, pink = [1,.45,.82];
+    d(SPHERE, 0, y, 0, 1.15, 0.8, 1.0, pink);
+    d(TORUS, 0, y - 0.35, 0, 0.98, 0.9, 0.8, [1,.75,.93], 1, 0, Math.PI / 2);
+    for (let i = -3; i <= 3; i++) for (let k = 0; k < 5; k++)
+      d(BALL, i * 0.28 + Math.sin(t * 4 + k + i) * 0.09, y - 0.55 - k * 0.2, (i % 2) * 0.25, 0.09, 0.14, 0.09, k % 2 ? pink : [1,.78,.95]);
+    face(d, y, 0.98);
+    for (const [dx, dy] of [[-0.55, 0.45], [0.2, 0.62], [0.7, 0.3]]) d(BALL, dx, y + dy, 0.55, 0.13, 0.13, 0.13, [1,.85,.96]);
+  },
+  clam(d, t) {       // ракушка с жемчужиной
+    const open = 0.25 + Math.abs(Math.sin(t * 1.5)) * 0.2, pink = [.98,.6,.66], light = [1,.82,.8];
+    d(SPHERE, 0, 0.4, 0, 1.25, 0.38, 1.0, pink);
+    d(SPHERE, 0, 0.62, 0.05, 1.12, 0.12, 0.9, light);
+    d(SPHERE, 0, 1.45 + open, -0.55, 1.25, 0.95, 0.24, pink, 1, 0, -open);
+    for (let i = -3; i <= 3; i++) {
+      d(BALL, i * 0.31, 2.25 + open - i * i * 0.07, -0.55, 0.19, 0.19, 0.2, light);
+      d(BALL, i * 0.34, 0.45, 0.93 - i * i * 0.04, 0.12, 0.3, 0.1, light);
+    }
+    d(SPHERE, 0, 1.05, 0.1, 0.45, 0.45, 0.45, [.97,.95,1]);
+    d(BALL, -0.14, 1.22, 0.48, 0.1, 0.1, 0.06, obWhite);
+  },
+  anchor(d, t) { anchorShape((m, x, y, z, ...r) => d(m, x, y, z, ...r)); d(SPHERE, 0, 0.05, 0, 1.25, 0.14, 0.8, [.86,.78,.55]); },
+  cloud(d, t) {      // грозовая туча
+    const y = 1.25 + Math.sin(t * 2) * 0.1, gray = [.42,.46,.64];
+    for (const [dx, dy, r] of [[-0.75,-0.1,0.55],[0,0.2,0.85],[0.75,-0.05,0.6],[-0.35,0.35,0.55],[0.4,0.4,0.5]])
+      d(SPHERE, dx, y + dy, 0, r, r * 0.85, r * 0.8, gray);
+    face(d, y + 0.15, 0.72, 1, true);
+    if (Math.sin(t * 9) > -0.2) d(BOLT, 0.5, y - 0.8, 0.1, 0.4, 0.55, 0.08, [1,.9,.15], 1, 0, 0, 5);
+    for (let i = 0; i < 6; i++) d(BALL, -0.9 + i * 0.32, y - 0.45 - ((t * 1.8 + i * 0.37) % 1) * 0.8, 0.3, 0.05, 0.13, 0.05, [.3,.6,1]);
+  },
+  balloon(d, t) {    // воздушный шар на посадке
+    const bob = Math.sin(t * 2) * 0.08, red = [1,.38,.35], yellow = [1,.82,.2];
+    d(ROUND, 0, 0.4 + bob, 0, 0.55, 0.38, 0.5, [.72,.48,.26]);
+    d(TORUS, 0, 0.78 + bob, 0, 0.56, 0.5, 0.5, [.55,.35,.18], 1, 0, Math.PI / 2);
+    for (const s of [-0.45, 0.45]) d(CYL, s, 1.15 + bob, 0, 0.025, 0.4, 0.025, obDark);
+    d(SPHERE, 0, 2.3 + bob, 0, 1.15, 1.2, 1.0, red);
+    d(SPHERE, 0, 2.3 + bob, 0, 0.65, 1.22, 1.03, yellow);
+    d(SPHERE, 0, 2.3 + bob, 0, 0.2, 1.235, 1.05, obWhite);
+    d(CYL, 0, 1.18 + bob, 0, 0.35, 0.1, 0.35, red);
+  },
+  pinwheel(d, t) {   // большая вертушка
+    d(CYL, 0, 0.8, -0.1, 0.1, 0.8, 0.1, obWhite);
+    d(SPHERE, 0, 0.08, 0, 0.8, 0.12, 0.6, [.98,.8,.9]);
+    pinwheelBlades((m, dx, y, dz, ...r) => d(m, dx, y, dz, ...r), 0, 1.75, t * 3);
+  },
+  speaker(d, t) {    // колонка, пульсирующая в такт
+    const k = 1 + Math.max(0, Math.sin(t * 11)) * 0.12;
+    d(ROUND, 0, 1.15, 0, 1.0, 1.15, 0.6, [.22,.18,.48]);
+    for (const [y, r] of [[0.7, 0.55], [1.75, 0.34]]) {
+      d(TORUS, 0, y, 0.62, r * k, r * k, r, [.2,1,.95], 1, 0, 0, 5);
+      d(SPHERE, 0, y, 0.55, r * 0.8, r * 0.8, 0.14, [.1,.08,.22], 1);
+      d(SPHERE, 0, y, 0.68, r * 0.3 * k, r * 0.3 * k, 0.1, [1,.35,.85], 1, 0, 0, 5);
+    }
+    for (const s of [-1, 1]) d(BOX, s * 0.9, 1.15, 0.62, 0.04, 0.9, 0.02, [1,.35,.85], 1, 0, 0, 5);
+  },
+  disco(d, t) {      // диско-шар
+    const y = 1.3 + Math.sin(t * 2) * 0.08, C = [[.8,.9,1],[.5,.65,.95],[1,.55,.9],[.45,1,.95]];
+    d(SPHERE, 0, y, 0, 1.0, 1.0, 1.0, [.45,.5,.75]);
+    for (let j = -2; j <= 2; j++) {
+      const b = j * 0.5, n = Math.round(14 * Math.cos(b));
+      for (let i = 0; i < n; i++) {
+        const a = i * TAU / n + t * 1.2;
+        if (Math.sin(a) < -0.3) continue;
+        d(BOX, Math.cos(a) * Math.cos(b) * 1.01, y + Math.sin(b) * 1.01, Math.sin(a) * Math.cos(b) * 1.01,
+          0.15, 0.16, 0.025, C[(i + j + 8) % 4], 1, Math.PI / 2 - a, -b, (i * 3 + j + Math.floor(t * 4)) % 5 ? 0 : 5);
+      }
+    }
+    d(CYL, 0, 0.18, 0, 0.55, 0.18, 0.55, [.3,.25,.55]);
+  },
+  arcade(d, t) {     // игровой автомат
+    d(ROUND, 0, 1.2, -0.1, 0.9, 1.2, 0.6, [.12,.55,.75]);
+    d(ROUND, 0, 2.3, 0.05, 0.92, 0.2, 0.62, [1,.35,.8], 1, 0, 0, 5);
+    d(BOX, 0, 1.68, 0.52, 0.68, 0.44, 0.04, [.04,.05,.14]);
+    for (let i = 0; i < 4; i++) {
+      const c = [[1,.9,.2],[.3,1,.5],[1,.4,.6],[.35,.8,1]][(i + Math.floor(t * 5)) % 4];
+      d(BOX, -0.4 + i * 0.27, 1.68 + Math.sin(t * 6 + i * 2) * 0.22, 0.58, 0.09, 0.09, 0.01, c, 1, 0, 0, 5);
+    }
+    d(ROUND, 0, 1.05, 0.55, 0.8, 0.09, 0.28, obWhite);
+    d(CYL, -0.35, 1.26, 0.62, 0.035, 0.13, 0.035, obDark);
+    d(BALL, -0.35, 1.42, 0.62, 0.12, 0.12, 0.12, [1,.25,.3]);
+    for (const dx of [0.15, 0.45]) d(BALL, dx, 1.16, 0.65, 0.1, 0.05, 0.1, [1,.85,.15], 1, 0, 0, 5);
+  }
+};
+function anchorShape(d) {
+  const metal = [.3,.42,.58];
+  d(CYL, 0, 1.35, 0, 0.16, 1.1, 0.16, metal);
+  d(TORUS, 0, 2.65, 0, 0.27, 0.27, 0.5, metal);
+  d(ROUND, 0, 2.05, 0, 0.75, 0.12, 0.14, metal);
+  for (let i = -5; i <= 5; i++) { const a = i * 0.22; d(BALL, Math.sin(a) * 1.15, 1.35 - Math.cos(a) * 1.1, 0, 0.2, 0.19, 0.18, metal); }
+  for (const s of [-1, 1]) d(CONE, s * 1.04, 1.03, 0, 0.27, 0.3, 0.2, metal);
+}
+function pinwheelBlades(d, dx, y, spin) {
+  const C = [[1,.4,.5],[1,.8,.2],[.4,.85,.5],[.35,.7,1],[.75,.5,1],[1,.6,.3]];
+  C.forEach((c, i) => {
+    const a = spin + i * TAU / 6;
+    for (let k = 1; k <= 4; k++) {
+      const b = a + k * 0.09, r = k * 0.28;
+      d(BALL, dx + Math.cos(b) * r, y + Math.sin(b) * r, 0.05 + i * 0.004, 0.1 + k * 0.045, 0.1 + k * 0.045, 0.07, c);
+    }
+  });
+  d(BALL, dx, y, 0.18, 0.18, 0.18, 0.12, obWhite);
+}
+function drawObstacle(o, time) { DRAW[o.type](local(o), time + o.seed); }
+/* ---------- зима: препятствия ---------- */
+const snowW = [.96,.98,1];
+function treeShape(d, t) {
+  const green = [.16,.52,.3], brown = [.5,.34,.22];
+  d(CYL, 0, 0.25, 0, 0.16, 0.25, 0.16, brown);
+  [[0.95, 1.25, 0.55], [1.75, 1.0, 0.5], [2.5, 0.72, 0.45]].forEach(([y, r, h], l) => {
+    d(CONE, 0, y, 0, r, h, r, green);
+    d(CONE, 0, y + h * 0.4, 0, r * 0.74, h * 0.6, r * 0.74, snowW);
+    for (let i = 0; i < 6; i++) {                                       // гирлянда и шарики
+      const a = i * 1.2 + l * 0.9, rr = r * 0.62;
+      const c = [[1,.3,.35],[1,.85,.3],[.4,.75,1],[.95,.5,.9]][(i + l) % 4];
+      d(BALL, Math.cos(a) * rr, y - h * 0.3 + (i % 2) * 0.1, Math.sin(a) * rr + 0.05, 0.1, 0.1, 0.1, c, 1, 0, 0,
+        (i + Math.floor(t * 3)) % 3 ? 0 : 5);
+    }
+  });
+  d(BALL, 0, 3.12, 0, 0.17, 0.17, 0.17, [1,.9,.3], 1, 0, 0, 5);
+  for (const [dx, dz, c] of [[-0.75, 0.9, [.9,.2,.25]], [0.7, 0.95, [.25,.65,.95]]]) {   // подарки
+    d(BOX, dx, 0.2, dz, 0.22, 0.2, 0.22, c);
+    d(BOX, dx, 0.2, dz, 0.235, 0.205, 0.04, snowW);
+  }
+}
+Object.assign(DRAW, {
+  snowball(d, t) {   // огромный снежный ком
+    const y = 1.1 + Math.abs(Math.sin(t * 2.4)) * 0.12, spin = t * 3;
+    d(SPHERE, 0, y, 0, 1.1, 1.1, 1.1, snowW);
+    for (let i = 0; i < 8; i++) {                                       // голубые комья на боку катятся
+      const a = spin + i * 0.8, b = i * 1.9;
+      d(BALL, Math.sin(b) * 0.95, y + Math.cos(a + b) * 0.95 * Math.cos(b), Math.abs(Math.sin(a + b)) * 0.5 + 0.5, 0.2, 0.17, 0.2, [.78,.88,.99]);
+    }
+    for (const [dx, dz] of [[-0.4, 0.5], [0.5, 0.2]]) d(BALL, dx, y + 0.5, dz + 0.8, 0.16, 0.14, 0.16, snowW);
+    d(SPHERE, 0, 0.02, 0, 0.9, 0.01, 0.7, [.55,.62,.78]);
+  },
+  snowman(d, t) {
+    const sw = Math.sin(t * 2) * 0.03;
+    d(SPHERE, 0, 0.8, 0, 0.85, 0.8, 0.85, snowW);
+    d(SPHERE, sw, 1.95, 0, 0.62, 0.6, 0.62, snowW);
+    d(SPHERE, sw * 1.5, 2.85, 0, 0.45, 0.45, 0.45, snowW);
+    for (const s of [-1, 1]) d(BALL, sw * 1.5 + s * 0.17, 2.95, 0.38, 0.05, 0.06, 0.04, obDark);
+    d(CONE, sw * 1.5, 2.83, 0.55, 0.07, 0.22, 0.07, [1,.55,.1], 1, 0, Math.PI / 2);   // морковка
+    d(TORUS, sw * 1.2, 2.45, 0, 0.5, 0.5, 0.5, [.95,.2,.28], 1, 0, Math.PI / 2);        // шарф
+    d(BOX, sw * 1.2, 2.2, 0.55, 0.1, 0.3, 0.05, [.95,.2,.28]);
+    for (let i = 0; i < 3; i++) d(BALL, sw, 1.75 + i * 0.28, 0.58 - i * 0.03, 0.06, 0.06, 0.04, obDark);
+    d(CYL, sw * 1.5, 3.25, 0, 0.32, 0.17, 0.32, [.1,.1,.18]);
+    d(CYL, sw * 1.5, 3.1, 0, 0.5, 0.02, 0.5, [.1,.1,.18]);
+    d(CYL, sw * 1.5, 3.19, 0, 0.33, 0.03, 0.33, [.9,.2,.28]);
+  },
+  tree: treeShape
+});
+function drawIce(o, time) {   // скользкая плитка: лёд на всю ширину дороги
+  const z = o.z, h = o.half;
+  draw(BOX, 0, -0.02, z, 5.75, 0.02, h, [.7,.91,1]);
+  draw(BOX, 0, 0.0, z, 5.3, 0.006, h * 0.985, [.88,.97,1], 0.5);
+  for (const e of [-1, 1]) draw(BOX, 0, 0.0, z + e * h, 5.75, 0.02, 0.18, [.45,.82,1], 1, 0, 0, 5);
+  for (let i = 0; i < 18; i++) {
+    const x = ((i * 2.9) % 5.2) - 2.6, zz = z + ((i * 13.7) % (h * 2)) - h;
+    draw(BOX, x, 0.02, zz, 0.55, 0.004, 0.03, [1,1,1], 1, 0.6 + (i % 3) * 0.4, 0, 5);
+    if (Math.floor(time * 3 + i) % 4 === 0) draw(BALL, x, 0.07, zz, 0.07, 0.07, 0.07, [1,1,1], 1, 0, 0, 5);
+  }
+}
+/* ---------- зима: декорации ---------- */
+function drawWinter(dist, time) {
+  draw(BOX, 0, -1.2, -50, 90, 0.5, 140, snowW);
+  drawRoad(dist, [.36,.44,.6], [1,1,1]);
+  for (const s of [-1, 1]) {
+    for (let i = 0; i < 30; i++) draw(BALL, s * (7.3 + (i % 3) * 0.45), -0.15, wrapZ(i * 6 + dist), 1 + (i % 2) * 0.3, 0.55, 1.6, snowW);
+    for (let i = 0; i < 4; i++) draw(BALL, s * (30 + i * 13), -4, -150 + i * 8, 16, 11 + i * 2, 12, [.9,.95,1]);
+  }
+  for (let i = 0; i < 16; i++) {                                         // заснеженные ёлки
+    const z = wrapZ(i * 11 + dist);
+    for (const s of [-1, 1]) {
+      const x = s * (10 + ((i * 7 + (s > 0 ? 3 : 0)) % 8) * 1.1), k = 0.85 + ((i * 5) % 4) * 0.15;
+      draw(CYL, x, 0.3, z, 0.2 * k, 0.7 * k, 0.2 * k, [.5,.36,.25]);
+      for (let l = 0; l < 3; l++) {
+        const y = (1.5 + l * 1.15) * k, r = (1.6 - l * 0.4) * k, h = 0.75 * k;
+        draw(CONE, x, y, z, r, h, r, [.2,.5,.38]);
+        draw(CONE, x, y + h * 0.3, z, r * 0.72, h * 0.62, r * 0.72, snowW);
+      }
+      draw(BALL, x, 4.5 * k, z, 0.14, 0.14, 0.14, [1,.9,.4], 1, 0, 0, 5);
+    }
+  }
+  const walls = [[.88,.52,.46],[.93,.8,.55],[.55,.7,.9],[.78,.6,.85]];
+  for (let i = 0; i < 8; i++) {                                          // уютные домики
+    const z = wrapZ(i * 23 + 6 + dist);
+    for (const s of [-1, 1]) {
+      const x = s * (19 + ((i * 3 + (s > 0 ? 1 : 0)) % 4) * 2.2), c = walls[(i + (s > 0 ? 2 : 0)) % 4];
+      draw(BOX, x, 1.1, z, 1.8, 1.1, 1.8, c);
+      draw(CONE, x, 3.15, z, 2.4, 1.0, 2.4, snowW);
+      draw(BOX, x + s * 0.7, 3.3, z + 0.5, 0.28, 0.5, 0.28, [.7,.4,.35]);
+      draw(BOX, x + s * 0.7, 3.82, z + 0.5, 0.33, 0.08, 0.33, snowW);
+      draw(BOX, x - s * 1.83, 1.3, z, 0.03, 0.42, 0.42, [1,.86,.45], 1, 0, 0, 5);
+      for (let k = 0; k < 3; k++) {
+        const q = (time * 0.5 + k / 3) % 1;
+        draw(BALL, x + s * 0.7, 4.1 + q * 2.2, z + 0.5, 0.15 + q * 0.2, 0.15 + q * 0.2, 0.15 + q * 0.2, [.92,.94,.98]);
+      }
+    }
+  }
+  for (let i = 0; i < 12; i++) {                                         // фонари-леденцы
+    const z = wrapZ(i * 15 + 3 + dist);
+    for (const s of [-1, 1]) {
+      for (let k = 0; k < 5; k++) draw(CYL, s * 6.5, 0.2 + k * 0.5, z, 0.09, 0.27, 0.09, k % 2 ? [1,1,1] : [.95,.2,.25]);
+      draw(BALL, s * 6.5, 2.75, z, 0.3, 0.26, 0.3, [1,.9,.55], 1, 0, 0, 5);
+    }
+  }
+  for (let i = 0; i < 4; i++) {                                          // арки с гирляндами
+    const z = wrapZ(i * 45 + 14 + dist);
+    draw(ARCH, 0, -0.2, z, 7.2, 7.2, 7.2, [.25,.6,.35]);
+    for (let k = 1; k < 12; k++) {
+      const a = k * Math.PI / 12;
+      draw(BALL, Math.cos(a) * 7.2, Math.sin(a) * 7.2 - 0.2, z, 0.2, 0.2, 0.2,
+        [[1,.35,.35],[1,.88,.3],[.4,.8,1],[.55,1,.55]][(k + Math.floor(time * 2)) % 4], 1, 0, 0, 5);
+    }
+  }
+  for (let i = 0; i < 50; i++) {                                         // снег
+    const q = (time * (0.1 + 0.02 * (i % 4)) + i * 0.173) % 1, r = 0.07 + (i % 3) * 0.03;
+    draw(BALL, ((i * 7.3) % 36) - 18 + Math.sin(time + i) * 0.5, 11 - q * 11.5, -((i * 5.9) % 80) - 4, r, r, r, [1,1,1], 1, 0, 0, 5);
+  }
+}
+
+
+/* ---------- локации ---------- */
+const ZONES = [
+  { name: 'Стеклянный город', fog: [.80,.94,.98], tint: [1,1,1], night: 0,
+    bg: 'linear-gradient(#3f9fe0 0%,#8fd3f4 28%,#ccf0fa 48%,#a8dc9a 60%,#6bbd7c 100%)', sun: 1 },
+  { name: 'Подводный тоннель', fog: [.06,.40,.62], tint: [.82,.95,1.05], night: 0,
+    bg: 'linear-gradient(#0a5f94 0%,#0f77a8 35%,#0a4f7e 65%,#06304f 100%)', sun: 0 },
+  { name: 'Мост в облаках', fog: [.90,.95,1], tint: [1.05,1,1], night: 0,
+    bg: 'linear-gradient(#4f8fe8 0%,#9cc8fa 30%,#e9f3ff 55%,#ffe6f0 80%,#fff 100%)', sun: 1 },
+  { name: 'Ночной неон', fog: [.08,.12,.32], tint: [.45,.52,.82], night: 1,
+    bg: 'radial-gradient(circle at 20% 15%,#fff 0 1px,transparent 2px) 0 0/130px 110px,radial-gradient(circle at 70% 60%,#bfe8ff 0 1px,transparent 2px) 0 0/90px 150px,linear-gradient(#050a24 0%,#17245c 40%,#2a4a8c 55%,#0b1740 100%)', sun: 0 }
+  ,{ name: 'Зимняя сказка', fog: [.86,.93,1], tint: [1,1.02,1.08], night: 0,
+    bg: 'linear-gradient(#6f9fd6 0%,#b5d3f0 32%,#e8f2fc 58%,#fff 100%)', sun: 1 }
+];
+const ZONE_LENGTH = 1100; // путь между порталами
+let zone = 0, zoneTimer = 0, portal = null, nextPortal = ZONE_LENGTH;
+// зима появляется после двух или трёх обычных локаций
+let lastRegular = 0, sinceWinter = 1, winterAt = 2;
+function nextZone() {
+  if (zone !== 4 && sinceWinter >= winterAt) return 4;
+  const from = zone === 4 ? lastRegular : zone, pool = [0, 1, 2, 3].filter(i => i !== from);
+  return pool[Math.floor(Math.random() * pool.length)];   // порядок обычных локаций случайный
+}
+// локация меняется каждые 3000 очков
+const ZONE_POINTS = 3000;
+let zoneStart = 0;
+function applyZone(i) {
+  zone = i;
+  const z = ZONES[i];
+  document.body.style.background = z.bg;
+  document.querySelector('.sun').style.display = z.sun ? '' : 'none';
+  gl.uniform3f(loc.fogCol, ...z.fog); gl.uniform3f(loc.tint, ...z.tint); gl.uniform1f(loc.night, z.night);
+}
+function toast(text) {
+  $('toast').textContent = text;
+  $('toast').classList.add('show');
+  clearTimeout(zoneTimer);
+  zoneTimer = setTimeout(() => $('toast').classList.remove('show'), 1800);
+}
+function enterZone(i) {
+  zoneStart = points;
+  if (i === 4) { sinceWinter = 0; winterAt = 2 + (Math.random() < 0.5 ? 1 : 0); } else { lastRegular = i; sinceWinter++; } // проезд через портал: вспышка цвета портала и новые декорации
+  const f = $('fade'), c = PORTAL_COLORS[i].map(v => Math.round(120 + v * 135));
+  f.style.transition = 'none'; f.style.background = `rgb(${c})`; f.style.opacity = 1;
+  applyZone(i);
+  f.offsetWidth; // применяем стиль до начала затухания
+  f.style.transition = ''; f.style.opacity = 0;
+  chime([72, 79, 84, 91]);
+  toast(ZONES[i].name);
+}
+function resetZone() {
+  clearTimeout(zoneTimer); portal = null; nextPortal = ZONE_LENGTH; zoneStart = 0;
+  lastRegular = 0; sinceWinter = 1; winterAt = 2 + (Math.random() < 0.5 ? 1 : 0);
+  $('fade').style.opacity = 0; $('toast').classList.remove('show');
+  if (gl) applyZone(0);
+}
+
+function drawRoad(dist, color, edge, glow = 0) {
+  draw(BOX, 0, -0.55, -50, 5.8, 0.5, 140, color);
+  for (const s of [-1, 1]) draw(BOX, s * 5.85, -0.2, -50, 0.18, 0.25, 140, edge, 1, 0, 0, glow);
+  for (let i = 0; i < 30; i++)
+    for (const x of [-1.8, 1.8]) draw(BOX, x, -0.04, wrapZ(i * 6 + dist), 0.08, 0.01, 1.4, [.85,.98,1], 1, 0, 0, glow);
+}
+function drawFish(x, y, z, c, dir, k) {
+  draw(BALL, x, y, z, 0.8 * k, 0.45 * k, 0.25 * k, c);
+  draw(FIN, x - dir * k, y, z, dir * 0.4 * k, 0.45 * k, 0.07 * k, c);
+  draw(BALL, x + dir * 0.45 * k, y + 0.1 * k, z + 0.23 * k, 0.1 * k, 0.1 * k, 0.05 * k, [.02,.05,.12]);
+}
+function drawTunnel(dist, time) {
+  draw(BOX, 0, -1.3, -50, 60, 0.5, 140, [.82,.76,.54]);              // песчаное дно
+  drawRoad(dist, [.2,.38,.55], [.4,1,.95], 5);
+  for (let i = 0; i < 18; i++) {                                    // рёбра стеклянного купола
+    const z = wrapZ(i * 10 + dist);
+    draw(ARCH, 0, -0.4, z, 8, 8, 6, [.72,.93,1]);
+    for (const a of [0.5, 1.57, 2.64]) draw(BALL, Math.cos(a) * 7.7, Math.sin(a) * 7.7 - 0.4, z, 0.24, 0.24, 0.24, [.75,1,.98], 1, 0, 0, 5);
+  }
+  for (const a of [0.32, 1.0, 2.14, 2.82])                          // продольные балки
+    draw(BOX, Math.cos(a) * 8, Math.sin(a) * 8 - 0.4, -70, 0.06, 0.06, 90, [.65,.9,1]);
+  const corals = [[1,.45,.55],[1,.65,.25],[.75,.45,.95],[.2,.8,.55]];
+  for (let i = 0; i < 18; i++) {
+    const z = wrapZ(i * 10 + 4 + dist);
+    for (const s of [-1, 1]) {
+      const x = s * (10 + (i * 3 + (s > 0 ? 2 : 0)) % 7), c = corals[(i + (s > 0 ? 1 : 0)) % 4];
+      for (const [dx, h] of [[-0.7, 1], [0, 1.7], [0.7, 1.2]]) {
+        draw(CYL, x + dx, h / 2 - 0.8, z, 0.22, h / 2, 0.22, c);
+        draw(BALL, x + dx, h - 0.8, z, 0.38, 0.38, 0.38, c);
+      }
+      for (let k = 0; k < 6; k++)                                    // водоросли
+        draw(BALL, s * 9 + Math.sin(time * 1.5 + i + k * 0.6) * k * 0.09, -0.6 + k * 0.55, z + 4, 0.2, 0.42, 0.12, [.15,.68,.4]);
+    }
+  }
+  for (let i = 0; i < 14; i++) {                                    // рыбы
+    const s = i % 2 ? 1 : -1, dir = i % 4 < 2 ? 1 : -1;
+    drawFish(s * (11 + (i * 7) % 9) + Math.sin(time * 0.6 + i) * 2 * dir, 2.5 + (i * 5) % 8, wrapZ(i * 13 + dist * 0.8),
+      [[1,.6,.1],[1,.85,.2],[.95,.35,.4],[.45,.85,1]][i % 4], Math.cos(time * 0.6 + i) > 0 ? dir : -dir, 0.9 + (i % 3) * 0.35);
+  }
+  for (let i = 0; i < 5; i++) {                                     // медузы
+    const x = (i % 2 ? 1 : -1) * (10 + i), y = 7 + Math.sin(time * 1.4 + i * 2) * 1.2, z = wrapZ(i * 36 + 12 + dist * 0.9);
+    draw(SPHERE, x, y, z, 1.1, 0.75, 1.1, [1,.7,.95], 0.65);
+    for (let k = -2; k <= 2; k++) draw(CYL, x + k * 0.35, y - 1.2, z, 0.05, 0.8, 0.05, [1,.8,.95]);
+  }
+  for (let i = 0; i < 30; i++)                                      // пузырьки
+    draw(BALL, (i % 2 ? 1 : -1) * (8.8 + (i * 3) % 6), (time * 1.5 + i * 0.9) % 11 - 0.5, wrapZ(i * 6 + dist), 0.13, 0.13, 0.13, [.8,.97,1]);
+}
+function drawSky(dist, time) {
+  drawRoad(dist, [.55,.7,.88], [1,1,1]);
+  draw(BOX, 0, -1.3, -50, 5.2, 0.3, 140, [.88,.94,1]);               // мост
+  for (let i = 0; i < 18; i++) {
+    const z = wrapZ(i * 10 + dist);
+    for (const s of [-1, 1]) {
+      for (const [dx, dy, r] of [[0, -3.2, 2.6], [3, -4, 2.2], [-1.8, -4.4, 2]])
+        draw(BALL, s * (9 + (i % 3) * 2 + dx), dy, z + (i % 2) * 3, r * 1.3, r * 0.8, r, [1,.98,1]);
+      draw(CYL, s * 5.9, 0.4, z, 0.07, 0.55, 0.07, [1,1,1]);         // перила
+      draw(BALL, s * 5.9, 1.05, z, 0.22, 0.22, 0.22, i % 2 ? [1,.7,.85] : [.55,.88,1]);
+    }
+    for (const s of [-1, 1]) draw(BOX, s * 5.9, 0.75, z, 0.05, 0.05, 5, [1,1,1]);
+  }
+  for (let i = 0; i < 8; i++) {                                     // летающие острова
+    const s = i % 2 ? 1 : -1, x = s * (13 + (i * 5) % 11), y = 1 + (i * 3) % 7 + Math.sin(time + i) * 0.4, z = wrapZ(i * 23 + dist);
+    draw(CONE, x, y - 1.6, z, 3, -1.8, 3, [.7,.58,.5]);
+    draw(SPHERE, x, y + 0.2, z, 3.2, 0.55, 3.2, [.5,.82,.45]);
+    draw(CYL, x, y + 1.4, z, 0.22, 0.9, 0.22, [.62,.48,.38]);
+    draw(BALL, x, y + 2.8, z, 1.3, 1.2, 1.3, i % 3 ? [.42,.74,.38] : [1,.7,.82]);
+  }
+  for (let i = 0; i < 3; i++) {                                     // радуги
+    const z = wrapZ(i * 60 + 20 + dist);
+    [[1,.5,.55],[1,.75,.4],[1,.93,.5],[.6,.9,.55],[.5,.8,1],[.72,.62,.98]].forEach((c, k) => {
+      const r = 8.6 - k * 0.3;
+      draw(ARCH, 0, -0.6, z, r, r, 3, c);
+    });
+  }
+  for (let i = 0; i < 6; i++) {
+    const x = (i % 2 ? 1 : -1) * (8 + i * 5), y = 15 + (i % 3) * 4, z = wrapZ(i * 31 + dist * 0.4);
+    for (const [dx, r] of [[-2.4, 1.6], [0, 2.4], [2.6, 1.8]]) draw(BALL, x + dx, y, z, r * 1.2, r * 0.8, r, [1,1,1]);
+  }
+}
+function drawScenery(dist, time) {
+  if (zone === 1) return drawTunnel(dist, time);
+  if (zone === 2) return drawSky(dist, time);
+  if (zone === 4) return drawWinter(dist, time);
+  drawCity(dist, time);
+  if (zone === 3) { // неоновые полосы и фонари
+    for (const s of [-1, 1]) draw(BOX, s * 5.85, 0.14, -50, 0.1, 0.05, 140, s > 0 ? [1,.4,.85] : [.3,1,.95], 1, 0, 0, 5);
+    for (let i = 0; i < 12; i++)
+      for (const s of [-1, 1]) draw(BALL, s * 6.0, 2.65, wrapZ(i * 15 + 7 + dist), 0.34, 0.27, 0.34, [1,.96,.7], 1, 0, 0, 5);
+  }
+}
+
+/* ---------- плиты-трамплины ---------- */
+function drawPad(o, time) {
+  const { x, z } = o;
+  draw(ROUND, x, 0.06, z, 1.45, 0.14, 2, [1,1,1]);
+  draw(ROUND, x, 0.17, z, 1.25, 0.07, 1.78, [.25,.85,.45]);
+  for (let i = 0; i < 3; i++) {                                        // бегущие стрелки «вперёд»
+    const dz = 1.1 - ((time * 1.8 + i / 3) % 1) * 2.2;
+    for (const s of [-1, 1]) draw(BOX, x + s * 0.37, 0.26, z + dz, 0.52, 0.02, 0.12, [1,.96,.35], 1, s * -0.65, 0, 5);
+  }
+}
+
+/* ---------- анимации аварий: своя для каждого препятствия ---------- */
+let death = null;
+const CRASH_TIME = 2.4;
+const ease = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };
+const CRASH_TEXT = {
+  ball: 'Мяч отбросил машину!', fountain: 'Машина утонула в фонтане!', bed: 'Мягкая посадка в клумбу!',
+  jelly: 'Медуза ударила током!', clam: 'Ракушка выстрелила жемчужиной!', anchor: 'Тебя придавило якорем!',
+  cloud: 'В машину ударила молния!', balloon: 'Воздушный шар унёс тебя ввысь!', pinwheel: 'Вертушка закрутила машину!',
+  snowball: 'Снежный ком закрутил машину!', snowman: 'Снеговик развалился, а ты застрял в сугробе!', tree: 'Ёлка упала на машину!',
+  speaker: 'Басы сдули машину!', disco: 'Диско-шар разлетелся вдребезги!', arcade: 'Тебя затянуло в игровой автомат!'
+};
+// эти препятствия анимация рисует сама (они ломаются или двигаются)
+const REPLACED = ['fountain', 'jelly', 'clam', 'anchor', 'cloud', 'balloon', 'pinwheel', 'disco', 'snowball', 'snowman', 'tree'];
+const keep = (shift, yaw = 0, pitch = 0, roll = 0) => ({ shift, yaw, pitch, roll });
+// положение машины во время аварии: сдвиг, поворот, наклон носа, крен
+function deathPose() {
+  const { t, type, side, o } = death, toX = o.x - death.x, toZ = o.z + 0.4;
+  const near = ease(t / 0.35), hit = Math.sin(Math.min(1, t / 0.4) * Math.PI);
+  switch (type) {
+    case 'ball': {      // отскакивает вбок, переворачиваясь
+      const f = Math.min(t, 1.2) / 1.2;
+      return keep([side * 4.2 * f, Math.sin(f * Math.PI) * 2.8 + f * 0.8, 2.2 * Math.sin(f * Math.PI / 2)], side * f * 2.2, 0, -side * f * Math.PI);
+    }
+    case 'fountain': {  // запрыгивает на чашу, клюёт носом и уходит под воду
+      const jump = ease(t / 0.7), sink = ease((t - 0.8) / 1.5), z = o.z;
+      return keep([toX * jump, Math.sin(jump * Math.PI) * 1.4 + 1.7 * jump - 4.3 * sink, z * jump], 0, -1.5 * ease((t - 0.15) / 0.7), Math.sin(t * 9) * 0.04 * sink);
+    }
+    case 'bed': {
+      const f = ease(t / 0.55), wobble = t > 0.55 ? Math.sin((t - 0.55) * 14) * Math.exp(-(t - 0.55) * 3) : 0;
+      return keep([toX * f, 0.7 * f, (toZ + 1.5) * f], 0.75 * f, -0.62 * f + wobble * 0.18, 0.18 * f + wobble * 0.15);
+    }
+    case 'jelly': {     // трясёт током
+      const k = t < 1.7 ? 1 : Math.max(0, 1 - (t - 1.7) * 3);
+      return keep([Math.sin(t * 63) * 0.13 * k, Math.abs(Math.sin(t * 41)) * 0.25 * k, 0.5 * near], Math.sin(t * 37) * 0.09 * k, 0, Math.sin(t * 53) * 0.12 * k);
+    }
+    case 'clam': {      // жемчужина отшвыривает назад
+      const f = ease((t - 0.35) / 1);
+      return keep([side * 1.2 * f, Math.sin(f * Math.PI) * 1.2, 3.2 * f], side * 3.6 * f);
+    }
+    case 'anchor': {    // якорь падает на капот
+      const f = ease((t - 0.58) / 0.18);
+      return keep([toX * near, -0.1 * f, 0.4 * hit], 0, 0.26 * f, side * 0.1 * f);
+    }
+    case 'cloud': {     // подскакивает от молнии
+      const f = Math.max(0, Math.min(1, (t - 0.3) / 0.8));
+      return keep([0, Math.sin(f * Math.PI) * 1.5, 0.8 * near], side * 0.5 * ease(f), 0, side * 0.25 * ease(f));
+    }
+    case 'balloon': {   // повисает под шаром и улетает
+      const f = Math.max(0, t - 0.35);
+      return keep([toX * near + Math.sin(t * 3) * 0.3 * f, f * f * 1.4, (o.z) * near], f * 0.6, Math.sin(t * 2.5) * 0.15, Math.sin(t * 3.2) * 0.22);
+    }
+    case 'pinwheel': {  // крутится волчком и взлетает
+      const f = ease(t / 2);
+      return keep([side * 2 * f, Math.sin(Math.min(1, t / 2) * Math.PI) * 2.6, 0.8 * f], side * f * TAU * 2.5);
+    }
+    case 'speaker': {   // звуковая волна отбрасывает кувырком
+      const f = ease((t - 0.25) / 1);
+      return keep([0, Math.sin(f * Math.PI) * 2.4 + 0.5 * f, 3 * f], 0, f * TAU * 0.5, side * 0.2 * f);
+    }
+    case 'disco': {     // занос по осколкам
+      const f = ease(t / 1.6);
+      return keep([-side * 2.2 * f, hit * 0.4, 1.2 * f - 0.8 * hit], -side * 4.4 * f, 0, side * 0.1 * hit);
+    }
+    case 'snowball': {  // кома не остановить: машину раскручивает волчком
+      const f = ease((t - 0.25) / 1.6);
+      return keep([side * 1.6 * f, hit * 0.3, -0.3 * hit], side * TAU * 1.25 * f, -0.15 * hit, side * 0.1 * f * (1 - f));
+    }
+    case 'snowman': {   // врезается и откатывается назад
+      const f = ease((t - 0.3) / 0.9);
+      return keep([toX * near * 0.6, hit * 0.35, toZ * near * 0.6 - 1.4 * f], 0, -0.3 * hit, side * 0.1 * hit);
+    }
+    case 'tree': {      // ёлка падает сверху
+      const f = ease((t - 0.5) / 0.25);
+      return keep([toX * near, -0.1 * f, 0.4 * hit], 0, 0.18 * f, side * 0.1 * f);
+    }
+    default: {          // arcade: затягивает в экран
+      const f = ease(t / 0.9);
+      return keep([toX * f, 1.1 * f, (o.z + 0.7) * f], f * 0.4, 0, f * 0.5);
+    }
+  }
+}
+// вода, молнии, осколки и прочее вокруг
+function drawDeathFx(time) {
+  const { t, type, o, side } = death, white = [1,1,1], d = local(o), p = deathPose().shift;
+  const carAt = [death.x + p[0], p[1], p[2]];
+  const burst = (n, fn) => { for (let i = 0; i < n; i++) { const a = i * 2.4, s = 1 + (i * 7 % 5) * 0.35; fn(i, Math.cos(a) * s, Math.sin(a) * s * 0.7); } };
+  const fly = (v, delay = 0.1) => { const k = Math.max(0, t - delay); return { k, y: Math.max(0.06, 0.8 + v * k - 6 * k * k) }; };
+  const flash = (x, y, z, c, r) => draw(SPHERE, x, y, z, r, r, r, c, 0.5, 0, 0, 5);
+  if (type === 'ball') {
+    if (t < 0.4) for (let i = 0; i < 8; i++)
+      draw(BALL, death.x + Math.cos(i) * t * 4, 1.2 + Math.sin(i * 0.8) * t * 4, -1, 0.18, 0.18, 0.18, [1,.92,.2], 1, 0, 0, 5);
+  } else if (type === 'fountain') {
+    fountainBasin(d);                                                  // чаша та же, что и была
+    const f = ease((t - 0.2) / 0.5);                                   // сбитая верхушка ложится на борт
+    d(CYL, 1.3 * f, 0.98 - 0.1 * f, 0, 0.17, 0.4, 0.17, white, 1, 0, 1.2 * f);
+    d(SPHERE, 1.75 * f, 1.38 - 1.15 * f, 0.5 * f, 0.6, 0.14, 0.6, white, 1, 0, 0.4 * f);
+    if (t > 0.6) burst(26, (i, dx, dz) => { const q = ((t - 0.6) * 1.3 + i / 26) % 1, power = Math.max(0.15, 1 - (t - 0.6) / 2);
+      draw(BALL, o.x + dx * q * 0.9, 0.6 + Math.sin(q * Math.PI) * 2 * power, o.z + dz * q * 0.9, 0.12, 0.18, 0.12, [.7,.93,1]); });
+    if (t > 1.2) for (let i = 0; i < 10; i++) { const q = (t * 1.1 + i / 10) % 1;
+      d(BALL, Math.sin(i * 3) * 0.8, 0.65 + Math.sin(q * Math.PI) * 0.25, Math.cos(i * 2) * 0.8, 0.07 + q * 0.12, 0.07 + q * 0.12, 0.07 + q * 0.12, white); }
+  } else if (type === 'bed') {
+    burst(40, (i, dx, dz) => { const { k, y } = fly(3.5 + i % 5, 0.3);
+      if (!k) return;
+      const s = Math.min(k, 1);
+      draw(BALL, o.x + dx * s * 1.5 + Math.sin(t * 5 + i) * 0.15, y, o.z + dz * s * 1.5, 0.17, 0.05, 0.12,
+        [[1,.35,.6],[1,.82,.1],[.65,.4,.95],[.35,.72,.25]][i % 4], 1, i + t * 3, i); });
+  } else if (type === 'jelly') {
+    DRAW.jelly(local({ x: o.x, z: o.z - 0.8 * ease(t / 0.4) }), time);
+    if (t < 1.7) {
+      for (let i = 0; i < 6; i++) { const a = i * TAU / 6 + Math.floor(t * 14) * 1.7;
+        draw(BOLT, carAt[0] + Math.cos(a) * 1.5, 1.2 + Math.sin(a) * 1.1, 0.6, 0.3, 0.42, 0.05, [1,.95,.3], 1, 0, 0, 5); }
+      if (Math.floor(t * 12) % 2) flash(carAt[0], 1 + p[1], p[2], [.6,.9,1], 1.9);
+    }
+  } else if (type === 'clam') {
+    DRAW.clam(d, 0);
+    const f = ease(t / 0.55), away = ease((t - 0.6) / 1.2);
+    draw(SPHERE, o.x - side * 3 * away, 1.05 + Math.sin(f * Math.PI) * 1.2 - 0.3 * away, o.z + f * 2.4 - away, 0.6, 0.6, 0.6, [.97,.95,1]);
+    for (let i = 0; i < 14; i++) { const q = (t + i / 14) % 1; d(BALL, Math.sin(i * 5) * 1.3, 0.5 + q * 2.5, Math.cos(i * 3), 0.12, 0.12, 0.12, [.85,.97,1]); }
+  } else if (type === 'anchor') {
+    const fall = Math.pow(Math.min(1, t / 0.6), 2), tip = side * 0.28 * ease((t - 0.6) / 0.35);
+    const x = o.x + (death.x - o.x) * fall, z = o.z + (1.45 - o.z) * fall, up = 5 * (1 - fall) + 0.55 * fall;
+    anchorShape((m, dx, y, dz, sx, sy, sz, c) => // якорь взлетает и обрушивается на багажник
+      draw(m, x + dx * Math.cos(tip) + y * Math.sin(tip), up + y * Math.cos(tip) - dx * Math.sin(tip), z + dz, sx, sy, sz, c));
+    if (t > 0.55) burst(18, (i, dx, dz) => { const k = Math.min(1, t - 0.55);
+      draw(BALL, death.x + dx * k * 1.4, 0.3 + k * (i % 4) * 0.5, 1.5 + dz * k, 0.22 * (1 - k) + 0.05, 0.18 * (1 - k) + 0.05, 0.2, [.88,.8,.58]); });
+  } else if (type === 'cloud') {
+    const cx = o.x + (death.x - o.x) * near01(t);
+    const c = local({ x: cx, z: o.z + (0.5 - o.z) * near01(t) });
+    for (const [dx, dy, r] of [[-0.9,0,0.65],[0,0.2,1],[0.9,0,0.7]]) c(SPHERE, dx, 4 + dy, 0, r, r * 0.8, r * 0.8, [.34,.36,.52]);
+    face(c, 4.15, 0.82, 1.1, true);
+    if (t > 0.3 && t < 0.9 && Math.floor(t * 16) % 3) {
+      draw(BOLT, cx, 2.4, 0.4, 0.75, 1.4, 0.1, [1,.95,.35], 1, 0, 0, 5);
+      flash(cx, 1.2, 0, [1,1,.7], 2.2);
+    }
+    if (t > 0.8) for (let i = 0; i < 12; i++) { const q = (t * 0.7 + i / 12) % 1;  // дым
+      draw(SPHERE, carAt[0] + Math.sin(i * 4) * 0.7 * q, 1 + q * 2.2, carAt[2] + Math.cos(i * 2) * 0.5, 0.15 + q * 0.3, 0.15 + q * 0.3, 0.15 + q * 0.3, [.22,.22,.28], 0.7 * (1 - q) + 0.05); }
+    for (let i = 0; i < 18; i++) draw(BALL, carAt[0] + Math.sin(i * 7) * 1.4, 3.6 - ((t * 2 + i * 0.13) % 1) * 3.4, Math.cos(i * 3) * 0.9, 0.04, 0.14, 0.04, [.35,.65,1]);
+  } else if (type === 'balloon') {
+    const y = p[1] + 1.55 * ease(t / 0.35);                            // шар над машиной
+    DRAW.balloon((m, dx, by, dz, ...r) => draw(m, carAt[0] + dx, by + y + (by > 1.5 ? 0.9 : 0), carAt[2] + dz, ...r), time);
+    for (const s of [-0.6, 0.6]) draw(CYL, carAt[0] + s, y + 2.1, carAt[2], 0.025, 0.9, 0.025, obDark);
+  } else if (type === 'pinwheel') {
+    d(CYL, 0, 0.8, -0.1, 0.1, 0.8, 0.1, white);
+    pinwheelBlades(d, 0, 1.75, time * 18);
+    for (let i = 0; i < 20; i++) { const a = i * 0.9 + t * 9, r = 1 + (i % 4) * 0.3;
+      draw(BALL, carAt[0] + Math.cos(a) * r, p[1] + i * 0.13, carAt[2] + Math.sin(a) * r, 0.13, 0.05, 0.13, white); }
+  } else if (type === 'speaker') {
+    for (let i = 0; i < 4; i++) { const q = t * 1.8 - i * 0.28;       // звуковые волны
+      if (q > 0 && q < 1.4) draw(ARCH, o.x, 1.2, o.z + 0.8 + q * 3, 0.5 + q * 1.6, 0.5 + q * 1.6, 2, i % 2 ? [.2,1,.95] : [1,.35,.85], 1, 0, 0, 5); }
+    burst(10, (i, dx, dz) => { const q = (t * 0.8 + i / 10) % 1;     // нотки
+      d(BALL, dx, 1 + q * 2.6, 1 + dz, 0.15, 0.11, 0.06, [1,.9,.3], 1, 0, 0, 5);
+      d(BOX, dx + 0.12, 1.25 + q * 2.6, 1 + dz, 0.025, 0.27, 0.02, [1,.9,.3], 1, 0, 0, 5); });
+  } else if (type === 'disco') {
+    d(CYL, 0, 0.18, 0, 0.55, 0.18, 0.55, [.3,.25,.55]);
+    const C = [[.8,.9,1],[.5,.65,.95],[1,.55,.9],[.45,1,.95]];
+    burst(60, (i, dx, dz) => { const { y } = fly(2 + i % 7, 0.05), s = Math.min(t, 1.1);
+      draw(BOX, o.x + dx * s * 1.7, y, o.z + dz * s * 2, 0.16, 0.16, 0.03, C[i % 4], 1, i + s * 6, i * 2 + (y > 0.1 ? s * 8 : 0), i % 3 ? 0 : 5); });
+  } else if (type === 'snowball') {
+    if (t < 0.3) DRAW.snowball(local({ x: o.x, z: o.z }), time);
+    burst(48, (i, dx, dz) => { const { k, y } = fly(3 + i % 5, 0.28);
+      if (!k) return;
+      const s = Math.min(k, 1.2), r = 0.13 + (i % 3) * 0.07;
+      draw(SPHERE, o.x + dx * s * 1.8, y, o.z + dz * s * 1.4 + 0.5, r, r * 0.85, r, i % 4 ? snowW : [.78,.88,1]); });
+    const grow = Math.max(0, Math.min(1, (t - 0.4) * 2));              // снег остаётся на машине
+    for (let i = 0; i < 8; i++) draw(BALL, carAt[0] + Math.sin(i * 2.1) * 0.7, carAt[1] + 0.95, carAt[2] + Math.cos(i * 1.7) * 1.1, 0.22 * grow, 0.12 * grow, 0.25 * grow, snowW);
+  } else if (type === 'snowman') {
+    const k = Math.max(0, t - 0.08), kk = Math.min(k, 1.4);
+    const fl = (y0, vy, vx, vz, r) => [o.x + vx * kk, Math.max(r, y0 + vy * kk - 6 * kk * kk), o.z + vz * kk];
+    d(SPHERE, 0, 0.8, 0, 0.85, 0.8, 0.85, snowW);
+    let q = fl(2.85, 3.2, side * 1.4, -1.5, 0.45);                      // голова
+    draw(SPHERE, ...q, 0.45, 0.45, 0.45, snowW);
+    for (const s of [-1, 1]) draw(BALL, q[0] + s * 0.17, q[1] + 0.1, q[2] + 0.38, 0.05, 0.06, 0.04, obDark);
+    draw(CONE, q[0], q[1] - 0.02, q[2] + 0.55, 0.07, 0.22, 0.07, [1,.55,.1], 1, 0, Math.PI / 2);
+    q = fl(1.95, 1.5, -side * 1.8, 0, 0.62); draw(SPHERE, ...q, 0.62, 0.6, 0.62, snowW);
+    q = fl(3.3, 5, side * 2, -1, 0.2); draw(CYL, ...q, 0.32, 0.17, 0.32, [.1,.1,.18]); draw(CYL, q[0], q[1] - 0.15, q[2], 0.5, 0.02, 0.5, [.1,.1,.18]);
+    burst(22, (i, dx, dz) => { const f = fly(2.5 + i % 4, 0.1);
+      draw(SPHERE, o.x + dx * Math.min(f.k, 1) * 1.5, f.y, o.z + dz * Math.min(f.k, 1) * 1.2, 0.14, 0.12, 0.14, snowW); });
+  } else if (type === 'tree') {
+    const phi = 1.25 * Math.pow(Math.min(1, t / 0.7), 2);
+    DRAW.tree((m, dx, y, dz, sx, sy, sz, c, a, ry, rx, mode) =>
+      draw(m, o.x + dx, y * Math.cos(phi) - dz * Math.sin(phi), o.z + dz * Math.cos(phi) + y * Math.sin(phi), sx, sy, sz, c, a, ry, (rx || 0) + phi, mode), time);
+    burst(26, (i, dx, dz) => { const { k, y } = fly(2 + i % 4, 0.65);
+      if (!k) return;
+      const s = Math.min(k, 1);
+      draw(BALL, death.x + dx * s * 1.6, y + 0.3, 0.3 + dz * s * 1.3, 0.12, 0.12, 0.12, [[1,.3,.35],[1,.85,.3],[.4,.75,1],[.95,.5,.9]][i % 4], 1, 0, 0, 5); });
+  } else if (type === 'arcade' && t > 0.7) {                         // arcade: машина рассыпается на пиксели
+    const k = ease((t - 0.7) / 1.1), C = [[.2,.75,1],[1,1,1],[.65,.95,.85],[.1,.15,.3]];
+    for (let i = 0; i < 70; i++) {
+      const sx = (i % 7 - 3) * 0.28, sy = (Math.floor(i / 7) % 5) * 0.26, tx = ((i * 3) % 7 - 3) * 0.16, ty = ((i * 5) % 5) * 0.14;
+      const q = Math.max(0, Math.min(1, k * 1.6 - (i % 10) * 0.06));
+      if (q < 1) draw(BOX, o.x + sx * (1 - q) + tx * q, 0.6 + sy * (1 - q) + (1.2 + ty) * q, (o.z + 1.9) * (1 - q) + (o.z + 0.65) * q,
+        0.11, 0.11, 0.11, C[i % 4], 1, 0, 0, 5);
+    }
+    if (k > 0.9) for (const [dx, dy, w] of [[0,0.12,0.4],[0,-0.08,0.24]]) d(BOX, dx, 1.68 + dy, 0.6, w, 0.07, 0.01, [1,.3,.4], 1, 0, 0, 5);
+  }
+}
+const near01 = t => ease(t / 0.35);
+
+/* ---------- порталы между локациями ---------- */
+const PORTAL_COLORS = [[.45,.95,.5],[.1,.65,1],[1,.62,.85],[.75,.35,1],[.7,.92,1]];
+function drawPortal(p, time) {
+  const c = PORTAL_COLORS[p.to], z = p.z, y = 1.6;
+  draw(ARCH, 0, y, z, 6.6, 6.6, 13, c, 1, 0, 0, 5);
+  draw(ARCH, 0, y, z - 0.3, 7.3, 7.3, 7, [1,1,1], 1, 0, 0, 5);
+  for (let i = 0; i < 40; i++) {                                    // закручивающийся вихрь
+    const f = i / 40, a = i * 0.8 + time * 2.5, r = 0.4 + f * 5.8;
+    if (y + Math.sin(a) * r > 0) draw(BALL, Math.cos(a) * r, y + Math.sin(a) * r, z + 0.1, 0.1 + f * 0.25, 0.1 + f * 0.25, 0.1, i % 3 ? c : [1,1,1], 1, 0, 0, 5);
+  }
+  draw(SPHERE, 0, y, z - 0.1, 6.5, 6.5, 0.05, c, 0.4, 0, 0, 5);
+  for (const s of [-1, 1]) draw(ROUND, s * 6.5, 0.4, z, 0.7, 0.7, 0.8, [1,1,1]);
+}
+
+/* ---------- монеты опыта ---------- */
+function drawCoin(o, time) {
+  const gold = [1,.8,.12], spin = time * 3 + o.z * 0.1;
+  draw(SPHERE, o.x, o.y, o.z, 0.44, 0.44, 0.09, gold, 1, spin);
+  draw(TORUS, o.x, o.y, o.z, 0.45, 0.45, 0.45, [1,.95,.55], 1, spin, 0, 5);
+  draw(SPHERE, o.x, o.y, o.z, 0.17, 0.25, 0.14, [1,.96,.7], 1, spin, 0, 5);
+  if (o.air) { // подсветка монет за прыжок
+    const k = 1 + Math.sin(time * 6 + o.z) * 0.12;
+    draw(SPHERE, o.x, o.y, o.z, 0.75 * k, 0.75 * k, 0.1, [1,.92,.25], 0.45, 0, 0, 5);
+    draw(TORUS, o.x, o.y, o.z, 0.8 * k, 0.8 * k, 0.4, [1,1,.7], 1, 0, 0, 5);
+  }
+}
+
+/* ---------- игра ---------- */
+const LANES = [-3.6, 0, 3.6];
+// time — длительность в секундах; щит действует до первого удара или пока не выйдет время
+const FX = {
+  slow:   { good: true,  icon: '🐌', name: 'Медленнее',     time: 4,  color: [.25,.66,.98] },
+  shield: { good: true,  icon: '🛡', name: 'Щит',           time: 6, color: [.2,.8,.62] },
+  fast:   { good: false, icon: '⚡', name: 'Быстрее',       time: 6,  color: [1,.78,.12] },
+  invert: { good: false, icon: '⇄', name: 'Руль наоборот', time: 5,  color: [.93,.3,.55] }
+};
+let state = 'menu', dist = 0, score = 0, points = 0, speed = 29, carX = 0, tilt = 0, run = 0, startBest = 0;
+let boost = 1; // текущий множитель скорости от эффектов
+let lane = 1, carY = 0, flying = false, airDist = 0;
+let ices = [], sinceIce = 0, carVx = 0;
+let obstacles = [], orbs = [], pickups = [], pads = [], active = {}, nextSpawn = 5, sinceFx = 0, sincePad = 0;
+
+function clearEffects() { active = {}; $('effects').textContent = ''; }
+function start() {
+  startBest = best;
+  dist = run = score = points = sinceFx = sincePad = 0; speed = 29; boost = 1; carX = tilt = 0;
+  lane = 1; carY = airDist = 0; flying = false; death = null;
+  obstacles = []; orbs = []; pickups = []; pads = []; ices = []; sinceIce = 0; carVx = 0; nextSpawn = 20;
+  clearEffects(); resetZone();
+  $('score').textContent = 0;
+  resume();
+}
+function resume() {
+  swipe = null;
+  state = 'play';
+  $('screen').style.display = 'none';
+  $('pause').style.visibility = 'visible';
+  $('play').blur();
+}
+function record() {
+  if (score <= best) return;
+  best = score;
+  $('best').textContent = best;
+  try { localStorage.setItem(KEY, best); } catch (e) {}
+}
+function menu(title, msg, button) {
+  $('logo').hidden = true; $('title').hidden = false; $('title').textContent = title; $('msg').textContent = msg; $('play').textContent = button;
+  $('screen').className = '';
+  $('screen').style.display = 'flex';
+}
+function crash(o) {
+  state = 'dying';
+  const side = carX > o.x + 0.2 ? 1 : carX < o.x - 0.2 ? -1 : (o.x > 0 ? -1 : 1);
+  death = { type: o.type, o: { x: o.x, z: o.z }, x: carX, side, t: 0, hit: o };
+  chime(o.type === 'ball' || o.type === 'speaker' ? [55, 67, 79] : [64, 57, 52], 'triangle');
+  record();
+  clearEffects();
+  $('pause').style.visibility = 'hidden';
+}
+function finishCrash() {
+  state = 'over';
+  menu(score > startBest ? 'Новый рекорд!' : 'Бум!', `${CRASH_TEXT[death.type]} Твой счёт: ${score}`, 'Ещё раз');
+}
+function pause() {
+  if (state !== 'play') return;
+  state = 'pause';
+  record();
+  menu('Пауза', `Счёт: ${score}`, 'Продолжить');
+}
+const toggle = () => { if (state === 'play') pause(); else if (state === 'pause') resume(); };
+$('play').onclick = () => { if (!gl || state === 'dying') return; if (state === 'pause') resume(); else start(); };
+$('pause').onclick = () => { toggle(); $('pause').blur(); };
+
+/* ---------- управление: только перестроение между полосами ---------- */
+function act(a) {
+  if (state !== 'play') return;
+  const d = (a === 'left' ? -1 : 1) * (active.invert ? -1 : 1);
+  lane = Math.max(0, Math.min(2, lane + d));
+}
+const KEYMAP = { ArrowLeft: 'left', KeyA: 'left', ArrowRight: 'right', KeyD: 'right' };
+addEventListener('keydown', e => {
+  if (e.code === 'Enter' && state !== 'play' && !e.repeat) { e.preventDefault(); $('play').click(); return; }
+  if (KEYMAP[e.code] && state === 'play') { e.preventDefault(); if (!e.repeat) act(KEYMAP[e.code]); }
+  if (e.code === 'KeyP' || e.code === 'Escape') toggle();
+});
+let swipe = null; // один свайп — одно действие, срабатывает сразу, не дожидаясь отрыва пальца
+canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); swipe = { x: e.clientX, y: e.clientY }; });
+canvas.addEventListener('pointermove', e => {
+  if (!swipe) return;
+  const dx = e.clientX - swipe.x, dy = e.clientY - swipe.y;
+  if (Math.abs(dx) < 22 || Math.abs(dx) < Math.abs(dy) * 0.6) return;
+  act(dx < 0 ? 'left' : 'right');
+  swipe = null;
+});
+for (const n of ['pointerup', 'pointercancel']) canvas.addEventListener(n, () => swipe = null);
+addEventListener('blur', pause);
+document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
+addEventListener('pagehide', () => { if (state === 'play' || state === 'pause') record(); });
+
+/* ---------- расстановка препятствий ---------- */
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const add = (type, x, z) => obstacles.push({ type, x, z, seed: rnd(0, 9) });
+const some = () => pick(TYPES_BY_ZONE[zone]); // препятствие текущей локации
+let lastFree = 0; // свободная полоса прошлого ряда: на ней нельзя отсиживаться
+function spawn(z) {
+  const hard = Math.min(1, run / 3000); // сложность растёт от 0 до 1
+  if (zone === 4 && sinceIce >= 5 && Math.random() < 0.45) { ices.push({ z, half: 26 }); sinceIce = 0; } else sinceIce++;
+  let [a, b, c] = shuffle([...LANES]);
+  if (c === lastFree && Math.random() < 0.8) [a, c] = [c, a];
+  sincePad++; sinceFx++;
+  // плита: монеты и дуга полёта видны заранее
+  if (sincePad >= 12 && run < nextPortal - 280 && Math.random() < 0.3) {
+    pads.push({ x: a, z, used: false });
+    add(some(), b, z); add(some(), c, z);
+    add(some(), a, z - PAD_LEN / 2);        // его машина перелетает
+    for (const f of [0.18, 0.32, 0.46, 0.6, 0.74, 0.86])
+      orbs.push({ x: a, z: z - f * PAD_LEN, y: 1 + arc(f), air: true });
+    sincePad = 0;
+    lastFree = a;
+    return;
+  }
+  // бафф или дебафф: всегда остаётся ещё одна свободная полоса, чтобы его можно было объехать
+  if (sinceFx >= 7 && Math.random() < 0.4) {
+    add(some(), a, z);
+    pickups.push({ type: pick(['slow', 'shield', 'fast', 'fast', 'invert', 'invert']), x: b, z });
+    sinceFx = 0;
+    lastFree = c;
+    return;
+  }
+  const r = Math.random();
+  let free;
+  if (r < 0.18 + hard * 0.14) {        // препятствие, которое в последний момент меняет полосу
+    const from = pick([b, c].filter(x => Math.abs(x - a) > 0)), to = from === 0 ? (a === 3.6 ? -3.6 : 3.6) : 0;
+    obstacles.push({ type: MOVERS[zone], x: from, to, z, seed: rnd(0, 9) });
+    if (to !== a) add(some(), a, z);   // после перестроения свободна ровно одна полоса
+    free = LANES.filter(x => x !== to && x !== a);
+  } else if (r < 0.88 + hard * 0.12) { // заняты две полосы
+    add(some(), a, z); add(some(), b, z);
+    free = [c];
+  } else {
+    add(some(), a, z);
+    free = [b, c];
+  }
+  lastFree = free[0];
+  if (Math.random() < 0.4) orbs.push({ x: free[0], z, y: 1 });
+}
+
+function applyEffect(type) {
+  if (type === 'slow') delete active.fast;   // противоположные эффекты отменяют друг друга
+  if (type === 'fast') delete active.slow;
+  active[type] = FX[type].time;
+}
+function showEffects() {
+  const html = Object.entries(active).map(([k, t]) =>
+    `<div class="fx ${FX[k].good ? 'good' : 'bad'}">${FX[k].icon} ${FX[k].name} · ${Math.ceil(t)} с</div>`).join('');
+  if ($('effects').innerHTML !== html) $('effects').innerHTML = html;
+}
+
+const PAD_LEN = 52, PAD_HEIGHT = 5.2;
+const arc = f => 4 * PAD_HEIGHT * f * (1 - f); // высота полёта на доле пути f
+function move(dt, step) {
+  const target = LANES[lane];
+  if (ices.some(i => Math.abs(i.z) < i.half)) {  // лёд: машину заносит, она реагирует с запозданием
+    carVx += ((target - carX) * 20 - carVx * 5) * dt;
+    carX = Math.max(-4.8, Math.min(4.8, carX + carVx * dt));
+  } else {
+    carVx = 0;
+    carX += (target - carX) * Math.min(1, dt * 15);
+  }
+  tilt += (Math.max(-1, Math.min(1, (target - carX) / 1.8)) - tilt) * Math.min(1, dt * 14);
+  if (!flying) return;
+  airDist += step;
+  const f = airDist / PAD_LEN;
+  carY = f < 1 ? Math.max(0, arc(f)) : 0;
+  if (f >= 1) { // приземление
+    flying = false;
+    obstacles = obstacles.filter(o => o.z < -14 || o.z > 4);
+  }
+}
+// задевает ли машина препятствие
+const blocks = o => !flying && Math.abs(o.z) < 2.1 && Math.abs(o.x - carX) < 1.7;
+
+function update(dt) {
+  for (const k in active) if ((active[k] -= dt) <= 0) delete active[k];
+  speed = Math.min(66, speed + dt * (speed < 46 ? 1.1 : 0.5));
+  // после замедления скорость возвращается постепенно, примерно за 4 секунды
+  const target = active.slow ? 0.65 : active.fast ? 1.3 : 1;
+  const rate = target > boost ? (active.fast ? 0.8 : 0.09) : 0.6;
+  boost += Math.max(-rate * dt, Math.min(rate * dt, target - boost));
+  const v = speed * boost;
+  const step = v * dt;
+  dist += step; run += step; points += step;
+  move(dt, step);
+
+  if (!portal) nextPortal = run + Math.max(0, zoneStart + ZONE_POINTS - points);
+  if (!portal && run > nextPortal - 110) {
+    portal = { z: -110, to: nextZone() };
+  }
+  if (portal) {
+    portal.z += step;
+    if (portal.z >= 0) {
+      enterZone(portal.to);
+      portal = null; nextPortal = run + 1e6; nextSpawn = 50;
+    }
+  }
+
+  nextSpawn -= step;
+  if (nextSpawn <= 0 && !portal) { // перед порталом дорога свободна
+    spawn(-95);
+    // чем дальше, тем меньше секунд между рядами: от 0.72 до 0.5
+    const gap = Math.max(19, v * (0.72 - 0.22 * Math.min(1, run / 3000))) + rnd(0, 3);
+    // после плиты оставляем место для приземления
+    nextSpawn = sincePad === 0 ? PAD_LEN + 24 : gap * (ices.length ? 1.25 : 1);
+  }
+  for (const list of [obstacles, orbs, pickups, pads, ices]) for (const o of list) o.z += step;
+  ices = ices.filter(o => o.z < 10 + o.half);
+  for (const o of obstacles) if (o.to !== undefined && o.z > -v * 0.95) // меньше секунды до встречи
+    o.x += Math.sign(o.to - o.x) * Math.min(Math.abs(o.to - o.x), 12 * dt);
+  const touches = (o, w) => Math.abs(o.z) < 1.9 && Math.abs(o.x - carX) < w;
+  for (const p of pads) if (!p.used && !flying && touches(p, 1.6)) {
+    p.used = true; flying = true; airDist = p.z; chime([60, 67, 72, 79, 84]);
+  }
+  pads = pads.filter(o => o.z < 10);
+  orbs = orbs.filter(o => {
+    if (touches(o, 1.5) && Math.abs(carY + 1 - o.y) < 1.6) { points += 50; chime([84, 91]); return false; }
+    return o.z < 10;
+  });
+  pickups = pickups.filter(o => {
+    if (touches(o, 1.5) && carY < 1.5) { applyEffect(o.type); chime(FX[o.type].good ? [72,76,79,84] : [67,63,60], 'triangle'); return false; }
+    return o.z < 10;
+  });
+  obstacles = obstacles.filter(o => o.z < 10);
+
+  score = Math.floor(points);
+  $('score').textContent = score;
+  if (score > best) $('best').textContent = score;
+  const hit = obstacles.filter(blocks);
+  if (hit.length) {
+    if (active.shield) { delete active.shield; obstacles = obstacles.filter(o => !hit.includes(o)); }
+    else return crash(hit[0]);
+  }
+  showEffects();
+}
+
+/* ---------- музыка и звуки (синтезируются прямо в браузере) ---------- */
+let audio = null, master = null, noise = null, track = null, muted = false;
+try { muted = localStorage.getItem('aquaDrive.muted') === '1'; } catch (e) {}
+const _ = 0;
+// у каждой локации свой жанр, инструменты и ритм; по две мелодии на локацию
+const SONGS = [
+  [ // город: солнечная босса-нова с маримбой
+    { style: 'city', step: 60 / 112 / 2, bar: 8, chords: [[60,64,67,71],[57,60,64,67],[62,65,69,72],[55,59,62,65]],
+      tune: [76,_,79,76,_,72,74,_, 76,_,72,_,69,_,_,_, 77,_,81,77,_,74,76,_, 74,_,71,_,67,_,_,_] },
+    { style: 'city', step: 60 / 120 / 2, bar: 8, chords: [[65,69,72,76],[64,67,71,74],[62,65,69,72],[60,64,67,71]],
+      tune: [81,81,_,79,_,76,_,72, 79,79,_,76,_,74,_,71, 77,_,74,_,69,72,74,77, 76,_,_,72,79,_,_,_] }
+  ],
+  [ // под водой: тёплый, спокойный эмбиент с мягкими мажорными аккордами
+    { style: 'water', step: 60 / 72 / 2, bar: 8, chords: [[53,57,60,64],[50,57,60,65],[58,62,65,69],[48,55,60,64]],
+      tune: [_,_,81,_,_,_,79,_, _,_,77,_,_,_,74,_, _,_,77,_,79,_,_,_, 76,_,_,_,72,_,_,_] },
+    { style: 'water', step: 60 / 68 / 2, bar: 8, chords: [[48,55,59,64],[45,52,57,60],[53,57,60,64],[55,59,62,64]],
+      tune: [_,_,76,_,_,_,79,_, _,_,76,_,_,72,_,_, _,_,77,_,_,_,81,_, _,_,79,_,_,_,74,_] }
+  ],
+  [ // облака: воздушный вальс с колокольчиками и арфой
+    { style: 'sky', step: 60 / 150 / 2, bar: 6, chords: [[55,59,62,67],[52,55,59,64],[60,64,67,72],[62,66,69,74]],
+      tune: [83,_,_,_,86,_, 88,_,_,_,83,_, 84,_,88,_,91,_, 90,_,_,_,_,_] },
+    { style: 'sky', step: 60 / 168 / 2, bar: 6, chords: [[53,57,60,65],[58,62,65,70],[55,58,62,67],[60,64,67,72]],
+      tune: [81,_,84,_,89,_, 86,_,_,_,82,_, 79,_,82,_,86,_, 84,_,_,_,_,_] }
+  ],
+  [ // ночь: синтвейв с плотным битом и басом
+    { style: 'night', step: 60 / 118 / 2, bar: 8, chords: [[57,60,64,69],[53,57,60,65],[48,52,55,60],[55,59,62,67]],
+      tune: [76,_,_,76,_,72,_,69, 72,_,_,_,69,_,72,_, 79,_,_,76,_,72,_,_, 74,_,71,_,74,79,_,_] },
+    { style: 'night', step: 60 / 128 / 2, bar: 8, chords: [[50,53,57,62],[46,50,53,58],[53,57,60,65],[48,52,55,60]],
+      tune: [_,74,77,_,81,_,77,74, _,74,77,_,82,_,_,_, _,77,81,_,84,_,81,77, _,76,79,_,82,79,_,_] }
+  ],
+  [ // зима: праздничные мотивы с бубенчиками (народные мелодии)
+    { style: 'snow', step: 60 / 148 / 2, bar: 8, intro: 0,
+      chords: [[60,64,67,72],[60,64,67,72],[60,64,67,72],[60,64,67,72],[53,57,60,65],[53,57,60,65],[60,64,67,72],[55,59,62,67]],
+      tune: [76,_,76,_,76,_,_,_, 76,_,76,_,76,_,_,_, 76,_,79,_,72,_,_,74, 76,_,_,_,_,_,_,_,
+             77,_,77,_,77,_,_,77, 77,_,76,_,76,_,76,76, 76,_,74,_,74,_,76,_, 74,_,_,_,79,_,_,_] },
+    { style: 'snow', step: 60 / 128 / 2, bar: 6, intro: 0,
+      chords: [[60,64,67,72],[60,64,67,72],[57,60,64,69],[55,59,62,67],[55,59,62,67],[60,64,67,72],[60,64,67,72],[55,59,62,67],[60,64,67,72],[60,64,67,72],[53,57,60,65],[55,59,62,67],[60,64,67,72],[53,57,60,65],[55,59,62,67],[60,64,67,72]],
+      tune: [_,_,_,_,67,_, 72,_,72,74,72,71, 69,_,69,_,69,_, 74,_,74,76,74,72, 71,_,67,_,67,_, 76,_,76,77,76,74, 72,_,69,_,67,_, 67,69,74,_,71,_, 72,_,_,_,_,_,
+             _,_,_,_,_,_, _,_,_,_,_,_, _,_,_,_,_,_, _,_,_,_,_,_, _,_,_,_,_,_, _,_,_,_,_,_, _,_,_,_,_,_] }
+  ]
+];
+const SONG_BARS = 16, FADE = 3; // тактов на песню и секунд на плавный переход
+const hz = m => 440 * Math.pow(2, (m - 69) / 12);
+function note(m, at, len, vol, type = 'sine', attack = 0.01, out = master, bend = 0) {
+  const o = audio.createOscillator(), g = audio.createGain();
+  o.type = type; o.frequency.setValueAtTime(hz(m), at);
+  if (bend) o.frequency.exponentialRampToValueAtTime(hz(m + bend), at + len);
+  g.gain.setValueAtTime(0.0001, at);
+  g.gain.exponentialRampToValueAtTime(vol, at + attack);
+  g.gain.exponentialRampToValueAtTime(0.0001, at + len);
+  o.connect(g); g.connect(out);
+  o.start(at); o.stop(at + len + 0.05);
+}
+function hiss(at, len, vol, freq, out) {
+  const s = audio.createBufferSource(), f = audio.createBiquadFilter(), g = audio.createGain();
+  s.buffer = noise; f.type = 'highpass'; f.frequency.value = freq;
+  g.gain.setValueAtTime(vol, at); g.gain.exponentialRampToValueAtTime(0.001, at + len);
+  s.connect(f); f.connect(g); g.connect(out); s.start(at); s.stop(at + len + 0.02);
+}
+function kick(at, vol, out) {
+  const o = audio.createOscillator(), g = audio.createGain();
+  o.frequency.setValueAtTime(120, at); o.frequency.exponentialRampToValueAtTime(42, at + 0.15);
+  g.gain.setValueAtTime(vol, at); g.gain.exponentialRampToValueAtTime(0.001, at + 0.2);
+  o.connect(g); g.connect(out); o.start(at); o.stop(at + 0.22);
+}
+const PLAY = {
+  city(t, at, step, bar, chord, m) {
+    const S = t.song.step, out = t.bus;
+    if (step === 2 || step === 5 || step === 7) for (const n of chord) note(n, at, S * 1.3, 0.035, 'triangle', 0.01, out);
+    if (step === 0 || step === 3 || step === 4) note(chord[step === 3 ? 2 : 0] - 12, at, S * 1.8, 0.15, 'sine', 0.01, out);
+    if (m) { note(m, at, 0.35, 0.11, 'sine', 0.004, t.send); note(m + 24, at, 0.07, 0.025, 'sine', 0.003, out); } // маримба
+    if (step === 0 || step === 4) kick(at, 0.16, out);
+    hiss(at, 0.05, step % 2 ? 0.045 : 0.018, 6500, out);
+    if (step === 3 || step === 6) note(96, at, 0.05, 0.03, 'square', 0.002, out);   // клаве
+  },
+  water(t, at, step, bar, chord, m) {
+    const S = t.song.step, out = t.bus;
+    if (step === 0) {
+      for (const n of chord) note(n, at, S * 8, 0.04, 'sine', S * 2, t.send);
+      note(chord[0] - 12, at, S * 7, 0.11, 'sine', S * 1, out);
+    }
+    if (step === 2 || step === 5) note(chord[(step === 2 ? 1 : 2)] + 12, at, S * 3, 0.03, 'sine', 0.01, t.send);   // тихая арфа
+    if (m) note(m, at, S * 4, 0.05, 'triangle', 0.02, t.send);
+    if (Math.random() < 0.12) note(88 + Math.floor(Math.random() * 3) * 2, at + Math.random() * S, 0.08, 0.018, 'sine', 0.005, t.send, 5); // редкие пузырьки
+  },
+  sky(t, at, step, bar, chord, m) {
+    const S = t.song.step, out = t.bus;
+    note(chord[[0,1,2,3,2,1][step]] + 12, at, S * 3, 0.055, 'triangle', 0.008, t.send); // арфа
+    if (step === 0) {
+      note(chord[0] - 12, at, S * 5, 0.12, 'sine', 0.05, out);
+      for (const n of chord) note(n + 12.05, at, S * 7, 0.016, 'sawtooth', S * 3, t.send); // струнные
+    }
+    if (m) for (const [add, vol] of [[0, 0.07], [12, 0.025], [19, 0.012]]) note(m + add, at, 1.3, vol, 'sine', 0.004, t.send); // колокольчики
+    if (step === 2 || step === 4) hiss(at, 0.12, 0.012, 9000, out);
+  },
+  snow(t, at, step, bar, chord, m) {           // бубенчики, «ум-па» и звонкая мелодия
+    const S = t.song.step, out = t.bus, n = t.song.bar;
+    hiss(at, 0.07, step % 2 ? 0.02 : 0.045, 7500, out);                // санные бубенцы
+    if (step === 0 || (n === 8 && step === 4)) note(chord[0] - 12, at, S * 1.8, 0.16, 'sine', 0.01, out);
+    else if (step % 2 === 0 && !(n === 8 && step === 4)) for (const k of [1, 2, 3]) note(chord[k], at, S * 1.5, 0.03, 'triangle', 0.01, out);
+    if (m) { note(m, at, S * 1.8, 0.1, 'triangle', 0.004, t.send); note(m + 12, at, S * 1.2, 0.04, 'sine', 0.004, t.send); note(m, at, S * 1.5, 0.05, 'sine', 0.004, out); }
+  },
+  night(t, at, step, bar, chord, m) {
+    const S = t.song.step, out = t.bus;
+    note(chord[0] - (step % 2 ? 12 : 24), at, S * 0.85, 0.075, 'sawtooth', 0.008, t.dark);  // бас восьмыми
+    if (step === 0) for (const n of chord) note(n + 0.08, at, S * 8, 0.022, 'sawtooth', 0.2, t.dark);
+    note(chord[step % 4] + 24, at, S * 0.7, 0.012, 'square', 0.004, out);
+    if (m) note(m, at, S * 2.5, 0.032, 'square', 0.02, t.send);
+    if (step % 2 === 0) kick(at, 0.24, out);
+    if (step === 2 || step === 6) { hiss(at, 0.2, 0.11, 1500, out); note(50, at, 0.1, 0.08, 'triangle', 0.002, out); } // малый
+    if (step % 2) hiss(at, 0.04, 0.04, 8000, out);
+  }
+};
+// дорожка: своя громкость и эхо, поэтому соседние песни плавно накладываются
+function makeTrack(z, n) {
+  const song = SONGS[z][n], bus = audio.createGain(), send = audio.createGain(), delay = audio.createDelay(2),
+        back = audio.createGain(), dark = audio.createBiquadFilter(), now = audio.currentTime;
+  bus.gain.setValueAtTime(0.0001, now); bus.gain.linearRampToValueAtTime(1, now + FADE);
+  bus.connect(master); send.connect(bus); send.connect(delay);
+  delay.delayTime.value = song.step * 3;
+  back.gain.value = song.style === 'water' || song.style === 'sky' || song.style === 'snow' ? 0.45 : 0.25;
+  delay.connect(back); back.connect(delay); back.connect(bus);
+  dark.type = 'lowpass'; dark.frequency.value = 1100; dark.connect(bus);
+  return { zone: z, n, song, bus, send, dark, beat: 0, next: now + 0.08, end: Infinity };
+}
+let fading = [];
+function switchTrack(z, n) {
+  const now = audio.currentTime;
+  if (track) {
+    track.bus.gain.cancelScheduledValues(now);
+    track.bus.gain.setValueAtTime(Math.max(0.0001, track.bus.gain.value), now);
+    track.bus.gain.linearRampToValueAtTime(0.0001, now + FADE);
+    track.end = now + FADE;
+    fading.push(track);
+  }
+  track = makeTrack(z, n);
+}
+function tick() {
+  if (audio.state !== 'running') return;
+  if (!track || track.zone !== zone) switchTrack(zone, 0);           // новая локация
+  else if (track.beat >= SONG_BARS * track.song.bar) switchTrack(zone, 1 - track.n); // вторая песня
+  for (const t of fading) if (audio.currentTime > t.end + 4) t.bus.disconnect();
+  fading = fading.filter(t => audio.currentTime <= t.end + 4);
+  for (const t of [track, ...fading]) {
+    const { song } = t;
+    t.next = Math.max(t.next, audio.currentTime);
+    while (t.next < Math.min(audio.currentTime + 0.25, t.end)) {
+      const step = t.beat % song.bar, bar = Math.floor(t.beat / song.bar);
+      const m = bar % SONG_BARS >= (song.intro === undefined ? 2 : song.intro) ? song.tune[t.beat % song.tune.length] : 0;
+      PLAY[song.style](t, t.next, step, bar, song.chords[bar % song.chords.length], m);
+      t.beat++; t.next += song.step;
+    }
+  }
+}
+function startAudio() {
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return;
+  if (!audio) {
+    audio = new AC();
+    master = audio.createGain(); master.gain.value = muted ? 0 : 0.7; master.connect(audio.destination);
+    noise = audio.createBuffer(1, audio.sampleRate / 4, audio.sampleRate);
+    noise.getChannelData(0).forEach((_, i, a) => a[i] = Math.random() * 2 - 1);
+    setInterval(tick, 60);
+  }
+  if (audio.state === 'suspended' && !document.hidden) audio.resume();
+}
+function chime(notes, type = 'sine') {
+  if (audio && audio.state === 'running') notes.forEach((m, i) => note(m, audio.currentTime + i * 0.07, 0.4, 0.14, type));
+}
+function showMute() {
+  $('mute').classList.toggle('off', muted);
+  $('mute').setAttribute('aria-label', muted ? 'Включить звук' : 'Выключить звук');
+}
+$('mute').onclick = () => {
+  muted = !muted; startAudio();
+  if (master) master.gain.value = muted ? 0 : 0.7;
+  try { localStorage.setItem('aquaDrive.muted', muted ? '1' : '0'); } catch (e) {}
+  showMute(); $('mute').blur();
+};
+showMute();
+addEventListener('pointerdown', startAudio);
+addEventListener('keydown', startAudio);
+document.addEventListener('visibilitychange', () => { if (audio) document.hidden ? audio.suspend() : audio.resume(); });
+
+if (gl) applyZone(0);
+function resize() {
+  const r = Math.min(devicePixelRatio || 1, 2);
+  canvas.width = innerWidth * r; canvas.height = innerHeight * r;
+}
+addEventListener('resize', resize); resize();
+
+let last = 0;
+function frame(ms) {
+  const dt = Math.min(0.05, (ms - last) / 1000 || 0), time = ms / 1000;
+  last = ms;
+  const steps = Math.ceil(dt * 60);
+  for (let i = 0; i < steps && state === 'play'; i++) update(dt / steps);
+  if (death) {
+    death.t += dt;
+    if (death.type === 'ball') { death.hit.x -= death.side * dt * 6 * Math.max(0, 1 - death.t / 2); death.hit.z -= dt * 9 * Math.max(0, 1 - death.t / 2); }
+    if (state === 'dying' && death.t > CRASH_TIME) finishCrash();
+  }
+  view += ((state === 'menu' ? 1 : 0) - view) * Math.min(1, dt * 4);
+
+  gl.viewport(0, 0, canvas.width, canvas.height);
+  gl.clearColor(0, 0, 0, 0);
+  gl.depthMask(true);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.enable(gl.DEPTH_TEST);
+  gl.disable(gl.BLEND);
+  const aspect = canvas.width / canvas.height, wide = aspect > 1;
+  const mix = (a, b) => a.map((v, i) => v + (b[i] - v) * view);
+  // в меню камера смотрит на водителя спереди; машина справа (или сверху на телефоне)
+  const eye = mix([carX * 0.55, 5 + carY * 0.45, 9.5], wide ? [1.7, 2.4, -5.6] : [1, 2.9, -8]);
+  const at = mix([carX * 0.35, 1.2 + carY * 0.35, -8], wide ? [1.55, 1.15, 0] : [0.7, -0.1, 0]);
+  // на узких экранах расширяем угол обзора, чтобы дорога помещалась целиком
+  const fov = Math.max(1.0, 2 * Math.atan(0.52 / aspect)) * (1 - view * 0.15);
+  const vp = viewProj(eye, at, fov, aspect);
+  gl.uniformMatrix4fv(loc.vp, false, vp);
+  gl.uniform3f(loc.eye, ...eye);
+
+  glass.length = 0;
+  drawScenery(dist, time);
+  if (death) {
+    const p = deathPose();
+    rig = makeRig([death.x, 0.6, 0], p.shift, p.yaw, p.pitch, p.roll);
+  } else if (carY > 0) rig = makeRig([carX, 0.6, 0], [0, carY, 0], 0, Math.cos(Math.PI * airDist / PAD_LEN) * 0.22, 0);
+  // в игровом автомате машина рассыпается на пиксели и исчезает
+  if (!(death && death.type === 'arcade' && death.t > 0.75)) drawCar(carX, tilt, dist, time);
+  rig = STILL;
+  if (carY > 0.2) draw(SPHERE, carX, 0.01, 0, 1.1, 0.01, 1.7, [.1,.2,.32], 0.35); // тень в прыжке
+  for (const o of pads) drawPad(o, time);
+  for (const o of ices) drawIce(o, time);
+  for (const o of obstacles) if (!(death && o === death.hit && REPLACED.includes(death.type))) drawObstacle(o, time);
+  if (death) drawDeathFx(time);
+  for (const o of obstacles) if (o.to !== undefined && Math.abs(o.to - o.x) > 0.2) { // куда оно сейчас перекатится
+    const dir = Math.sign(o.to - o.x);
+    for (let i = 0; i < 3; i++) {                  // мигающие «уголки» в сторону движения
+      const x = o.x + dir * (1.35 + i * 0.55), k = Math.floor(time * 8 - i) % 3 ? 0.11 : 0.15;
+      for (let n = -2; n <= 2; n++)
+        draw(BALL, x - dir * Math.abs(n) * 0.17, 0.9 + n * 0.22, o.z, k, k, k, [1,.7,.05], 1, 0, 0, 5);
+    }
+  }
+  if (portal) drawPortal(portal, time);
+  for (const p of pads) if (!p.used) draw(CYL, p.x, 3, p.z, 1.1, 3, 1.1, [1,.93,.35], 0.2, 0, 0, 5); // луч над плитой
+  for (const p of pads) if (!p.used) for (let f = 0.08; f < 0.97; f += 0.07)       // пунктир полёта
+    draw(BALL, p.x, 1 + arc(f), p.z - f * PAD_LEN, 0.14, 0.14, 0.14, [1,.97,.6], 1, 0, 0, 5);
+  for (const o of orbs) drawCoin(o, time);
+
+  for (const o of pickups) drawPickup(o, time);
+  if (active.shield && !death) { // перед самым окончанием щит мигает
+    if (active.shield > 2 || Math.sin(time * 14) > -0.3) draw(SPHERE, carX, 1.1 + carY, 0, 1.6, 1.5, 2.15, [.3,.95,.7], 0.5, 0, 0, 4);
+  }
+
+  gl.enable(gl.BLEND);
+  gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  gl.depthMask(false);
+  glass.sort((a, b) => a[3] - b[3]); // сначала дальние
+  for (const g of glass) emit(...g);
+  requestAnimationFrame(frame);
+}
+if (gl) requestAnimationFrame(frame);
+</script>
+</body>
+</html>
